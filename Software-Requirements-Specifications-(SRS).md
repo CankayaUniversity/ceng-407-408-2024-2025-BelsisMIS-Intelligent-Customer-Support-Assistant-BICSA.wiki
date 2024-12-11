@@ -350,8 +350,9 @@ Alternate Flows:
 3.a.1. Administrators configure additional data collection requirements.
 ```
 Use Case Diagram:
+![image](https://github.com/user-attachments/assets/5ab8c622-6822-4e61-96ae-9bc2022d2ce4)
 
-3.1.4. 3 AI Based Text to Response Conversion
+3.1.4.3 AI Based Text to Response Conversion
 
 Actors: Administrators, Users
 
@@ -413,6 +414,7 @@ iii. Generates a suitable response.
        knowledge base updates.
 
 Use Case Diagram:
+<img width="432" alt="image" src="https://github.com/user-attachments/assets/61eea313-e746-427a-b0f2-e8686a7d262d" />
 
 3.1.4.4 Handling Frequently Asked Questions (FAQ)
 
@@ -458,7 +460,7 @@ Flow:
     o Action: Chatbot suggests possible answers if FAQ match is not found.
 
 Use Case Diagram:
-
+<img width="412" alt="image" src="https://github.com/user-attachments/assets/1cdc6c0e-ac83-49a3-a32d-ea33ce0d78db" />
 
 3.1.4.5 Providing Step by Step Guidance in BelsisMIS Modules
 
@@ -515,7 +517,7 @@ Questions (Chatbot)
        to answer follow-up questions related to the complex operation.
 
 Use Case Diagram:
-
+<img width="427" alt="image" src="https://github.com/user-attachments/assets/49ca4ab5-4d88-4f01-8df1-71b0c6c164c5" />
 
 #### 3.2 Non-Functional Requirements
 
