@@ -1,9 +1,7 @@
 ```
 ÇANKAYA UNIVERSITY
 ```
-# Software Requirements
-
-## Specification
+# Software Requirements Specification
 
 #### Level-0 Support Chatbot for BelsisMIS
 
@@ -18,43 +16,57 @@
 #### Mehmet Efe Kaya 202111024
 
 
-## Table of Contents
+# Table of Contents
 
-- Specification
-- Software Requirements Specification (SRS)
-   - 1. Introduction
-      - 1.1 Purpose
-      - 1.2 Scope
-      - 1.3 Glossary
-      - 1.5 Overview of the Document
-   - 2. Overall Description
-      - 2.1 Product Perspective
-      - 2.1.1 Development Methodology
-      - 2.2 User Characteristics
-      - 2.3 Product Features
-   - 3. Requirements Specification
-      - 3.1 Functional Requirements
-      - Flow:
-      - Alternate Flows:
-      - 3.2 Non-Functional Requirements
-      - 3.3 External Interface Requirements
-      - 3.4 Performance Requirements
-      - 3.5 Design Constraints....................................................................................................................
-      - 3.6 Test and Validation Requirements
-   - 4. Technical Details
-      - 4.1 Technology Stack
-      - 4.2 Security Features
-      - 4.3 API’s
-      - 4.4 AI Model
-   - 5. Risk Management
-      - 5.1 Potential Risks
-      - 5.2 Mitigation Strategies.................................................................................................................
-   - 6. Documentation
-      - 6.1 User Documentation
-      - 6.2 Technical Documentation
-   - 7. Deployment and Maintenance
-   - 8. Conclusion
-   - References
+1. **Introduction**
+   - 1.1 Purpose
+   - 1.2 Scope
+   - 1.3 Glossary
+   - 1.4 Overview of the Document
+
+2. **Overall Description**
+   - 2.1 Product Perspective
+   - 2.2 Development Methodology
+   - 2.3 User Characteristics
+   - 2.4 Product Features
+
+3. **Requirements Specification**
+   - 3.1 Functional Requirements
+     - 3.1.1 Integration
+     - 3.1.2 Data Handling
+     - 3.1.3 Reporting
+     - 3.1.4 Use Cases
+       - 3.1.4.1 User Inquiry Resolution
+       - 3.1.4.2 Behavior Analysis for Continous Improvement
+       - 3.1.4.3 AI Based Text to Response Conversion
+       - 3.1.4.4 Handling Frequently Asked Questions (FAQ)
+       - 3.1.4.5 Providing Step by Step Guidance in BelsisMIS Modules
+   - 3.2 Non-Functional Requirements
+     - 3.2.1 Performance
+     - 3.2.2 Availability
+     - 3.2.3 Security 
+     - 3.2.4 Scalability
+
+4. **Technical Details**
+   - Technology Stack
+   - Security Features
+   - APIs
+   - AI Model
+
+5. **Risk Management**
+   - Potential Risks
+   - Mitigation Strategies
+
+6. **Documentation**
+   - User Documentation
+   - Technical Documentation
+
+7. **Deployment and Maintenance**
+
+8. **Conclusion**
+
+9. **References**
+
 
 
 ## Software Requirements Specification (SRS)
