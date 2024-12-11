@@ -529,10 +529,10 @@ accurate responses and 24/7 availability [1 5 ].
 ● Valuable Customer Insights: Gain in-depth information about customer needs and
 preferences [1 5 ].
 ● Self-Service Options: Provide conveniences such as answering frequently asked
-questions and offering relevant information [1 5 ].
+questions and offering relevant information [ 15 ].
 ● Elimination of Redundancies: Prevent repetitive issues by providing consistent
 support across all channels [ 15 ].
-● Income Increase: Enhanced customer experience can lead to increased sales [1 5 ].
+● Income Increase: Enhanced customer experience can lead to increased sales [ 15 ].
 ```
 
 ## 5.2. Privacy and Data Security in Chatbots
