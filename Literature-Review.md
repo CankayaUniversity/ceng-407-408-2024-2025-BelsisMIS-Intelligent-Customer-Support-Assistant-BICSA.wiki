@@ -1,23 +1,3 @@
-# ÇANKAYA UNIVERSITY
-
-# COMPUTER ENGINEERING DEPARTMENT
-
-# CENG 407 LITERATURE REVIEW
-
-# A Review of the Computer Science Literature Relating to
-
-# AI- Powered Chatbot for Customer Support
-
-## Ali Emrecan Selvili
-
-## Ege Beçin
-
-## Ahmet Selçuk Özdil
-
-## Mehmet Efe Kaya
-
-## Yusuf Tuna Üner
-
 
 # Abstract
 
