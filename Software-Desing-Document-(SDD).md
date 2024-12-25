@@ -39,7 +39,6 @@ improve user satisfaction, and enhance the efficiency of municipal operations.
 
 ### 1.3 Glossary
 
-```
 Chatbot: A software application that interacts with users in natural language to provide information or perform tasks automatically.
 Level-0 Support: Basic support that handles simple and repetitive user inquiries without human intervention.
 Natural Language Processing (NLP): A technology that enables the chatbot to understand, process, and generate human language in a meaningful way.
@@ -48,7 +47,6 @@ BELSİS.NET: An ERP system designed to manage various operations within municipa
 API (Application Programming Interface): A set of protocols and tools that allows different software applications to communicate and interact seamlessly.
 PostgreSQL: An advanced, open-source database management system used for storing and managing structured data.
 
-```
 ### 1 .4 Overview of the Document
 
 This document provides a detailed description of the design and architecture of the Level- 0
