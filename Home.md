@@ -9,7 +9,7 @@ The chatbot prioritizes usability, security, and flexibility. This initiative no
 ## Team Members
 - Ali Emrecan Selvili 202111031 
 - Ege Beçin 202011067 [egebecin](https://github.com/egebecin)
-- Mehmet Efe Kaya 202111024
+- Mehmet Efe Kaya 202111024 [MehmetEfeKaya](https://github.com/MehmetEfeKaya)
 - Yusuf Tuna Üner 202011077
 - Ahmet Selçuk Özdil 202011040
 
