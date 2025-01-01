@@ -7,8 +7,8 @@ Integrated across key BELSİS.NET modules, it ensures 24/7 availability via web 
 
 The chatbot prioritizes usability, security, and flexibility. This initiative not only streamlines support operations but also aligns with the evolving needs of municipal services, delivering an efficient, user-friendly, and future-proof solution.
 ## Team Members
-- Ali Emrecan Selvili 202111031
-- Ege Beçin 202011067
+- Ali Emrecan Selvili 202111031 
+- Ege Beçin 202011067(https://github.com/egebecin)
 - Mehmet Efe Kaya 202111024
 - Yusuf Tuna Üner 202011077
 - Ahmet Selçuk Özdil 202011040
