@@ -95,7 +95,7 @@ streamlined communication, enhanced user satisfaction, and a significant reducti
 operational costs. This initiative also aligns with global trends in e-governance, promoting
 accessibility and efficiency.
 
-## #### 1.2 Scope
+##  1.2 Scope
 
 The AI chatbot is designed to support all modules of BELSİS.NET, a comprehensive ERP
 software system used by over 150 of municipalities in Turkey. The chatbot will leverage
