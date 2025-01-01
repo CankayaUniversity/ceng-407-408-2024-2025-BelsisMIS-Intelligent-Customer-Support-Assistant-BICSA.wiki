@@ -134,7 +134,7 @@ specification, covering functional requirements, external interface requirements
 performance metrics. Additional sections address technical constraints, risk management, and
 documentation requirements.
 
-### 2. Overall Description
+# 2. Overall Description
 
 The chatbot acts as a bridge between municipal employees and the complex functionalities of
 the BELSİS.NET system. The Level 0 AI-powered chatbot is designed to modernize user
@@ -151,7 +151,7 @@ The chatbot prioritizes usability, security, and flexibility. This initiative no
 support operations but also aligns with the evolving needs of municipal services, delivering
 an efficient, user-friendly, and future-proof solution.
 
-#### 2.1 Product Perspective
+##  2.1 Product Perspective
 
 The AI-powered chatbot for BELSİS.NET will serve as a key component of the municipal
 ERP system, enhancing user interaction and support services. It replaces outdated ASP-based
@@ -174,7 +174,7 @@ Key features of the product include:
 The development prioritizes scalability, allowing the chatbot to serve the diverse needs of
 municipalities with varying user bases.
 
-#### 2.1.1 Development Methodology
+### 2.1.1 Development Methodology
 
 The project will utilize Agile development methodologies, focusing on iterative and
 incremental delivery. Jira will serve as the primary project management tool, enabling the
@@ -198,7 +198,7 @@ Scrum roles include:
 This approach ensures adaptability to changing requirements and fosters a collaborative
 environment.
 
-#### 2.2 User Characteristics
+##  2.2 User Characteristics
 
 The Level 0 user support chatbot is designed to assist municipal employees, particularly those
 who may not have extensive technical expertise or deep knowledge of the BELSİS.NET
@@ -224,7 +224,7 @@ Needs:
 - Accurate, context-aware responses tailored to internal processes.
 - Tools to monitor chatbot performance and update its knowledge base as needed.
 
-#### 2.2.1 End Users
+###  2.2.1 End Users
 
 - Primary Users: Municipal employees using BELSİS.NET for various operational
     tasks.
@@ -233,14 +233,14 @@ Needs:
     o Accurate and consistent responses to inquiries.
     o Availability across web and mobile platforms.
 
-#### 2.2.2 Administrators
+###  2.2.2 Administrators
 
 - Role: Configure and maintain the chatbot.
 - Requirements:
     o Technical knowledge of the BELSİS.NET system.
     o Ability to update chatbot’s knowledge base as needed.
 
-#### 2.3 Product Features
+##  2.3 Product Features
 
 - 24/7 availability for user support.
 - AI-driven natural language processing [5]
@@ -250,9 +250,9 @@ Needs:
 - Uses converted speech to text as prompt (request) for chatbot automatically.
 
 
-### 3. Requirements Specification
+#  3. Requirements Specification
 
-#### 3.1 Functional Requirements
+##  3.1 Functional Requirements
 
 In order to achieve success for our chatbot we need to respond at least %70 of the request
 made by users over phone calls. For that we need to convert speech to text using an AI and
@@ -271,7 +271,7 @@ aiming to solve those problems.
 - It shall interact with all modules of BELSİS.NET, such as accounting and personnel
     management, for query resolution.
 
-#### 3.1.2 Data Handling
+###  3.1.2 Data Handling
 
 - The BELSİS.NET system uses SQLServer and the chatbot shall utilize PostgreSQL as
     its default database, with flexibility for alternative database options based on project
@@ -284,14 +284,14 @@ aiming to solve those problems.
     Human Resources Module: Salaries, employee informations, performance
     evaluations.
 
-#### 3.1.3 Reporting
+###  3.1.3 Reporting
 
 - The system shall generate reports on chatbot performance, including response
     accuracy and resolution rates.
 - It shall log popular queries and areas where human intervention is required.
 
 
-#### 3.1.4 Use Cases
+### 3.1.4 Use Cases
 
 #### 3.1.4.1 User Inquiry Resolution
 
@@ -405,7 +405,7 @@ iii. Generates a suitable response.
     a. The user has the option to provide feedback on the response to help improve
        system accuracy.
 
-#### Alternate Flows:
+Alternate Flows:
 
 1 .a. Invalid Query Submitted
 
@@ -531,7 +531,7 @@ Questions (Chatbot)
 Use Case Diagram: <br>
 <img width="427" alt="image" src="https://github.com/user-attachments/assets/49ca4ab5-4d88-4f01-8df1-71b0c6c164c5" />
 
-#### 3.2 Non-Functional Requirements
+##  3.2 Non-Functional Requirements
 
 The system will incorporate robust load balancing mechanisms to effectively manage surges
 in user activity. This ensures that users experience a seamless interaction with the chatbot,
@@ -541,31 +541,31 @@ and reliable query response times. These measures collectively ensure that the c
 remains responsive, efficient, and capable of handling the demands of a diverse and growing
 user base, even under heavy workload conditions.
 
-3.2.1 Performance
+### 3.2.1 Performance
 
 - The chatbot shall process user queries within 2 seconds on average.
 - It shall support up to 100 concurrent users.
 
-3.2.2 Availability
+### 3.2.2 Availability
 
 - The chatbot shall operate 24/7 without downtime, except during scheduled
     maintenance.
 
-3.2.3 Security
+### 3.2.3 Security
 
 - It shall use encryption protocols for data exchange such as TLS (Transport Layer
     Security), to ensure secure and reliable data exchange between the chatbot and its
     users.
 - The chatbot shall comply with data protection regulations, such as KVKK.
 
-3.2.4 Scalability
+### 3.2.4 Scalability
 
 - The system shall scale to accommodate the needs of additional municipalities as
     required.
 
-#### 3.3 External Interface Requirements
+## 3.3 External Interface Requirements
 
-3.3.1 User Interfaces
+### 3.3.1 User Interfaces
 
 - The chatbot shall be accessible through the BELSİS.NET web interface and mobile
     application.
@@ -573,36 +573,36 @@ user base, even under heavy workload conditions.
     with varying technical expertise.
 
 
-3.3.2 Hardware Interfaces
+### 3.3.2 Hardware Interfaces
 
 - The chatbot shall require minimal hardware, leveraging the existing infrastructure of
     BELSİS.NET.
 - No specialized hardware is needed.
 
-3.3.3 Software Interfaces
+### 3.3.3 Software Interfaces
 
 - The chatbot shall interface with the BELSİS.NET application and its associated
     modules.
 - It shall integrate with the PostgreSQL database for efficient data handling.
 
-3.3.4 Communication Interfaces
+### 3.3.4 Communication Interfaces
 
 - The chatbot shall support HTTPS for secure communication.
 - It shall ensure seamless data exchange between the web and mobile platforms.
 
-#### 3.4 Performance Requirements
+## 3.4 Performance Requirements
 
 - The system shall maintain a minimum uptime of 99.9% annually.
 - Query response time shall not exceed 2 seconds under standard load conditions.
 
-#### 3.5 Design Constraints....................................................................................................................
+## 3.5 Design Constraints
 
 - The chatbot shall adhere to the existing design principles of the BELSİS.NET
     interface.
 - It must be compatible with current web and mobile technologies used by
     municipalities.
 
-#### 3.6 Test and Validation Requirements
+## 3.6 Test and Validation Requirements
 
 - Unit testing shall be conducted to ensure individual components function correctly.
 - Integration testing shall verify seamless interaction between the chatbot and
@@ -610,7 +610,7 @@ user base, even under heavy workload conditions.
 - User acceptance testing shall involve feedback from municipal employees to validate
     usability.
 
-### 4. Technical Details
+# 4. Technical Details
 
 The backend system shall incorporate a modular architecture, allowing seamless updates and
 feature expansions. Additionally, the integration of advanced AI libraries, such as
@@ -619,7 +619,7 @@ feature expansions. Additionally, the integration of advanced AI libraries, such
 TensorFlow or PyTorch, will provide a robust framework for natural language understanding
 and contextual analysis.
 
-#### 4.1 Technology Stack
+## 4.1 Technology Stack
 
 - Frontend: React for web interfaces, Flutter for mobile.
 - Backend: The chatbot system is planned to be developed using Python with FastAPI
@@ -629,13 +629,13 @@ and contextual analysis.
 - Hosting: Local deployment on dedicated servers with containerized deployment using
     Docker
 
-#### 4.2 Security Features
+## 4.2 Security Features
 
 - End-to-end encryption for all communications.
 - Role-based access control to restrict sensitive actions.
 - Regular security audits to identify vulnerabilities.
 
-#### 4.3 API’s
+## 4.3 API’s
 
 During the integration phase of the Level 0 AI-powered user support chatbot, custom APIs
 will be developed to ensure seamless communication between the chatbot and the existing
@@ -643,7 +643,7 @@ Belsis.NET system. The new APIs will be designed to meet the scalability and sec
 requirements of the system, allowing the chatbot to access relevant data in real-time while
 maintaining strict compliance with data privacy regulations.
 
-#### 4.4 AI Model
+## 4.4 AI Model
 
 For the development of the user support chatbot, the chosen AI model will leverage Natural
 Language Processing (NLP) capabilities to understand and respond to user queries
@@ -677,21 +677,21 @@ operation:
 - Bot Protection:
     o Anti-bot measures like CAPTCHA will safeguard against malicious activities.
 
-### 5. Risk Management
+# 5. Risk Management
 
 User adoption of the chatbot might be slower than expected, particularly among less tech-
 savvy employees. To prevent this, a phased rollout plan with targeted training sessions and
 user incentives will be implemented, ensuring gradual but steady acceptance of the new
 system.
 
-#### 5.1 Potential Risks
+## 5.1 Potential Risks
 
 - Technical: Compatibility issues during integration with legacy systems.
 - Operational: Insufficient training for end-users leading to underutilization.
 - Project: Delays in development caused by unforeseen technical challenges or
     resource constraints.
 
-#### 5.2 Mitigation Strategies.................................................................................................................
+## 5.2 Mitigation Strategies
 
 - Technical: Conduct thorough testing and create fallback solutions to ensure smooth
     integration with existing systems.
@@ -702,7 +702,7 @@ system.
 - Project: Implement a robust project management framework with regular check-ins
     to prevent delays.
 
-### 6. Documentation
+# 6. Documentation
 
 Step-by-step guides and user-friendly documentation will be developed by converting
 ASP files into comprehensive end-user manuals. These resources will play a crucial
@@ -711,19 +711,19 @@ model provides accurate, context-aware, and reliable responses. Although these
 manuals are not intended for direct use by end-users, they will enable the chatbot to
 deliver seamless and effective support based on the information they contain.
 
-#### 6.1 User Documentation
+## 6.1 User Documentation
 
 - The chatbot will include user manuals to guide employees in using its features
     effectively.
 - Tutorials will be embedded within the application for quick onboarding.
 
-#### 6.2 Technical Documentation
+## 6.2 Technical Documentation
 
 - Developers will receive API documentation for the chatbot’s integration points.
 - Maintenance guides will be provided for system administrators to update and
     configure the chatbot.
 
-### 7. Deployment and Maintenance
+# 7. Deployment and Maintenance
 
 The deployment and maintenance of the Level 0 user support chatbot will follow a structured
 process to ensure seamless integration, reliable performance, and adaptability.
@@ -744,7 +744,7 @@ users with the chatbot’s features.
 This approach ensures the chatbot remains an effective, reliable, and adaptable tool for
 municipal operations.
 
-### 8. Conclusion
+# 8. Conclusion
 
 This document provides a comprehensive overview of the design, requirements, and
 implementation plan for a Level 0 AI-powered support chatbot for BELSİS.NET, a municipal
@@ -771,7 +771,7 @@ for a more efficient, user-friendly, and scalable support system, contributing s
 the digital transformation of public services and setting the stage for future technological
 advancements in this sector.
 
-### References
+# References
 
 **[1]:** “Explaining IT Support Levels: How L0, L1, L2, L3, L4 Support Tier Work” [Online].
 Available: https://www.certguidance.com/explaining-support-levels-itil-itsm/. [Accessed 5
