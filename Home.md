@@ -11,7 +11,7 @@ The chatbot prioritizes usability, security, and flexibility. This initiative no
 - Ege Beçin 202011067 [egebecin](https://github.com/egebecin)
 - Mehmet Efe Kaya 202111024 [MehmetEfeKaya](https://github.com/MehmetEfeKaya)
 - Yusuf Tuna Üner 202011077
-- Ahmet Selçuk Özdil 202011040
+- Ahmet Selçuk Özdil 202011040 [aselcuk8](https://github.com/aselcuk8)
 
 ## Advisor
 - Hayri Sever
