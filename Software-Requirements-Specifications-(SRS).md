@@ -224,7 +224,7 @@ Needs:
 - Accurate, context-aware responses tailored to internal processes.
 - Tools to monitor chatbot performance and update its knowledge base as needed.
 
-2.2.1 End Users
+#### 2.2.1 End Users
 
 - Primary Users: Municipal employees using BELSİS.NET for various operational
     tasks.
@@ -233,7 +233,7 @@ Needs:
     o Accurate and consistent responses to inquiries.
     o Availability across web and mobile platforms.
 
-2.2.2 Administrators
+#### 2.2.2 Administrators
 
 - Role: Configure and maintain the chatbot.
 - Requirements:
@@ -264,14 +264,14 @@ Resolution”... The main problems users face using ai chatbots are usually not 
 correct answers or not receiving them fast enough so with our functional requirements we are
 aiming to solve those problems.
 
-3.1.1 Integration
+#### 3.1.1 Integration
 
 - The chatbot shall be integrated within the BELSİS.NET web and mobile applications.
     It should be an integral integration.
 - It shall interact with all modules of BELSİS.NET, such as accounting and personnel
     management, for query resolution.
 
-3.1.2 Data Handling
+#### 3.1.2 Data Handling
 
 - The BELSİS.NET system uses SQLServer and the chatbot shall utilize PostgreSQL as
     its default database, with flexibility for alternative database options based on project
@@ -284,16 +284,16 @@ aiming to solve those problems.
     Human Resources Module: Salaries, employee informations, performance
     evaluations.
 
-3.1.3 Reporting
+#### 3.1.3 Reporting
 
 - The system shall generate reports on chatbot performance, including response
     accuracy and resolution rates.
 - It shall log popular queries and areas where human intervention is required.
 
 
-3.1.4 Use Cases
+#### 3.1.4 Use Cases
 
-3.1.4.1 User Inquiry Resolution
+#### 3.1.4.1 User Inquiry Resolution
 
 Actors: End-users (Municipality employees).
 
@@ -328,7 +328,7 @@ Use Case Diagram:<br>
 <img width="452" alt="image" src="https://github.com/user-attachments/assets/79de1f20-ddd9-475b-9420-5ef04945744d" />
 
 
-3.1.4.2 Behavior Analysis for Continous Improvement
+#### 3.1.4.2 Behavior Analysis for Continous Improvement
 
 Actors: Administrators
 
@@ -364,7 +364,7 @@ Alternate Flows:
 Use Case Diagram:
 ![image](https://github.com/user-attachments/assets/5ab8c622-6822-4e61-96ae-9bc2022d2ce4)
 
-3.1.4.3 AI Based Text to Response Conversion
+#### 3.1.4.3 AI Based Text to Response Conversion
 
 Actors: Administrators, Users
 
@@ -428,7 +428,7 @@ iii. Generates a suitable response.
 Use Case Diagram: <br>
 <img width="432" alt="image" src="https://github.com/user-attachments/assets/61eea313-e746-427a-b0f2-e8686a7d262d" />
 
-3.1.4.4 Handling Frequently Asked Questions (FAQ)
+#### 3.1.4.4 Handling Frequently Asked Questions (FAQ)
 
 Actors: End-users (Municipality employees).
 
@@ -474,7 +474,7 @@ Flow:
 Use Case Diagram: <br>
 <img width="412" alt="image" src="https://github.com/user-attachments/assets/1cdc6c0e-ac83-49a3-a32d-ea33ce0d78db" />
 
-**3.1.4.5 Providing Step by Step Guidance in BelsisMIS Modules
+#### 3.1.4.5 Providing Step by Step Guidance in BelsisMIS Modules
 
 Actors: End-users (Municipality employees).
 
