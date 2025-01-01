@@ -503,7 +503,7 @@ and preferences, enabling them to provide more meaningful and effective services
 
 **Main Benefits of Omnichannel Integration:**
 
-```
+
 ● Increased Customer Satisfaction: Customer satisfaction is boosted through instant,
 accurate responses and 24/7 availability [1 5 ].
 ● Valuable Customer Insights: Gain in-depth information about customer needs and
@@ -513,7 +513,7 @@ questions and offering relevant information [ 15 ].
 ● Elimination of Redundancies: Prevent repetitive issues by providing consistent
 support across all channels [ 15 ].
 ● Income Increase: Enhanced customer experience can lead to increased sales [ 15 ].
-```
+
 
 ## 5.2. Privacy and Data Security in Chatbots
 
