@@ -339,13 +339,13 @@ Triggers: The system periodically monitors and collects interaction data.
 
 Preconditions:
 
-User interactions must be logged securely. <br>
-Data collection is compliant with privacy regulations.
+- User interactions must be logged securely. <br>
+- Data collection is compliant with privacy regulations.
 
 Postconditions:
 
-Enhanced accuracy of AI model predictions. <br>
-Improved overall user experience through better response handling.
+- Enhanced accuracy of AI model predictions. <br>
+- Improved overall user experience through better response handling.
 
 Flow:
 
