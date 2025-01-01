@@ -12,3 +12,8 @@ The chatbot prioritizes usability, security, and flexibility. This initiative no
 - Mehmet Efe Kaya 202111024
 - Yusuf Tuna Üner 202011077
 - Ahmet Selçuk Özdil 202011040
+
+## Ana Başlıklar
+1. [Projenin Detayları](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/wiki/Proje-Detaylari)
+2. [Literatür İncelemesi](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/wiki/Literature-Review)
+3. [Yazılım Gereksinim Belgesi (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-AI-based-Firefighting-Vehicle/wiki/Software-Requirements-Specification)
