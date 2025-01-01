@@ -77,9 +77,9 @@
 
 ## Software Requirements Specification (SRS)
 
-# ### 1. Introduction
+#  1. Introduction
 
-## #### 1.1 Purpose
+##  1.1 Purpose
 
 The purpose of this document is to provide a detailed Software Requirements Specification
 (SRS) for the development of an AI-powered chatbot for BELSİS.NET. The chatbot aims to
