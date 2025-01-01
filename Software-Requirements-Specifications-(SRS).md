@@ -264,7 +264,7 @@ Resolution”... The main problems users face using ai chatbots are usually not 
 correct answers or not receiving them fast enough so with our functional requirements we are
 aiming to solve those problems.
 
-#### 3.1.1 Integration
+### 3.1.1 Integration
 
 - The chatbot shall be integrated within the BELSİS.NET web and mobile applications.
     It should be an integral integration.
@@ -382,7 +382,7 @@ Postconditions: User receives an AI-generated response.
 
 Optional user feedback is logged for system improvement.
 
-#### Flow:
+Flow:
 
 1. User Submits Query
     a. Trigger: A user initiates interaction by submitting a text query to the chatbot
