@@ -36,9 +36,7 @@ accuracy and customer satisfaction, the report offers insights into optimizing c
 user experiences and streamline support operations.
 
 
-# 2. Chatbot Development Environments and
-
-# Technologies
+# 2. Chatbot Development Environments and Technologies
 
 At this section we are going to investigate the features of some of the most popular
 platforms to create chatbots and also we’ll discuss the custom build approach and see
