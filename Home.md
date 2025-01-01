@@ -17,3 +17,4 @@ The chatbot prioritizes usability, security, and flexibility. This initiative no
 - [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-BelsisMIS-Intelligent-Customer-Support-Assistant-BICSA/wiki/Literature-Review)
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-BelsisMIS-Intelligent-Customer-Support-Assistant-BICSA/wiki/Literature-Review)
 - [Software Requirements Specifications (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-BelsisMIS-Intelligent-Customer-Support-Assistant-BICSA/wiki/Software-Requirements-Specifications-(SRS))
+- [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-BelsisMIS-Intelligent-Customer-Support-Assistant-BICSA/wiki/Software-Desing-Document-(SDD))
