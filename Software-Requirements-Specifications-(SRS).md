@@ -309,7 +309,7 @@ Postconditions: The chatbot resolves the query
 
 Flow:
 
-#### 1. User Logs In ####: It’s the precondition.
+#### 1. User Logs In####: It’s the precondition.
 
 #### 2. User Asks a Question: user enters a query regarding a BelsisMIS module.
 
