@@ -474,7 +474,7 @@ Flow:
 Use Case Diagram: <br>
 <img width="412" alt="image" src="https://github.com/user-attachments/assets/1cdc6c0e-ac83-49a3-a32d-ea33ce0d78db" />
 
-3.1.4.5 Providing Step by Step Guidance in BelsisMIS Modules
+**3.1.4.5 Providing Step by Step Guidance in BelsisMIS Modules
 
 Actors: End-users (Municipality employees).
 
