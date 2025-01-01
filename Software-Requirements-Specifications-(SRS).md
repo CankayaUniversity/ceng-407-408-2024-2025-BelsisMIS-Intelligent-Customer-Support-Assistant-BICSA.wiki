@@ -111,7 +111,7 @@ inconsistent answers, providing municipalities with a scalable, efficient, and u
 solution. The project has no significant business or technical constraints in terms of budget,
 timeline, or technology stack, offering a flexible framework for development.
 
-## #### 1.3 Glossary
+##  1.3 Glossary
 
 - **BELSİS.NET** : An ERP system for municipal management.
 - Level 0 Support: Basic level of support, handling common and repetitive inquiries
@@ -125,7 +125,7 @@ timeline, or technology stack, offering a flexible framework for development.
 - PostgreSQL: An advanced, open-source relational database [3].
 - Jira: Jira is a tool for managing projects and tracking tasks efficiently.
 
-## #### 1.4 Overview of the Document
+##  1.4 Overview of the Document
 
 This document is structured to describe the functional and non-functional requirements of the
 chatbot. Section 2 provides an overview of the system, including its perspective, user
