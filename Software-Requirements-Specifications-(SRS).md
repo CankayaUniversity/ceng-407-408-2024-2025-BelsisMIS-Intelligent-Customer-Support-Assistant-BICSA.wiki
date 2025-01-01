@@ -425,7 +425,7 @@ iii. Generates a suitable response.
     o The issue is logged, and the Administrator is notified for model retraining or
        knowledge base updates.
 
-Use Case Diagram:
+Use Case Diagram: <br>
 <img width="432" alt="image" src="https://github.com/user-attachments/assets/61eea313-e746-427a-b0f2-e8686a7d262d" />
 
 3.1.4.4 Handling Frequently Asked Questions (FAQ)
@@ -471,7 +471,7 @@ Flow:
 6. Provide Suggested Answers (Chatbot)
     o Action: Chatbot suggests possible answers if FAQ match is not found.
 
-Use Case Diagram:
+Use Case Diagram: <br>
 <img width="412" alt="image" src="https://github.com/user-attachments/assets/1cdc6c0e-ac83-49a3-a32d-ea33ce0d78db" />
 
 3.1.4.5 Providing Step by Step Guidance in BelsisMIS Modules
@@ -528,7 +528,7 @@ Questions (Chatbot)
        The help content is provided to the user, and the chatbot remains in the same context
        to answer follow-up questions related to the complex operation.
 
-Use Case Diagram:
+Use Case Diagram: <br>
 <img width="427" alt="image" src="https://github.com/user-attachments/assets/49ca4ab5-4d88-4f01-8df1-71b0c6c164c5" />
 
 #### 3.2 Non-Functional Requirements
