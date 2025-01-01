@@ -311,23 +311,19 @@ Flow:
 
 **1. User Logs In**: It’s the precondition.
 
-#### 2. User Asks a Question: user enters a query regarding a BelsisMIS module.
+**2. User Asks a Question**: user enters a query regarding a BelsisMIS module.
 
-#### 3. Chatbot Processes the Query: parses the user's query and matches it to relevant
-
-```
+**3. Chatbot Processes the Query**: parses the user's query and matches it to relevant 
 modules or topics in its database.
-```
-#### 4. Chatbot prepares and provides a step-by-step Solution : The chatbot generates a
 
-```
+**4. Chatbot prepares and provides a step-by-step Solution**: The chatbot generates a
 solution to the query with detailed steps and displays it to the user.
-```
-```
+
+
 3.a Insufficient Data in Query
 3.a.1. Chatbot asks for additional information
 3.a.2. The user provides the required details.
-```
+
 Use Case Diagram:
 <img width="452" alt="image" src="https://github.com/user-attachments/assets/79de1f20-ddd9-475b-9420-5ef04945744d" />
 
