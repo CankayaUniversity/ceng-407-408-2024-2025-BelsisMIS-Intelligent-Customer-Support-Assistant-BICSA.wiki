@@ -363,8 +363,8 @@ Flow:
 
 Alternate Flows:
 
-Data Collection Initiated: Logs user interactions automatically during a set period.<br>
-Behavior Analysis Conducted: Identifies behavior patterns and evaluates success rates.
+3.a. Insufficient Data for Analysis: The system flags insufficient data.<br>
+3.a.1. Administrators configure additional data collection requirements. şunu
 
 
 Use Case Diagram:
