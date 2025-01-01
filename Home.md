@@ -14,7 +14,7 @@ The chatbot prioritizes usability, security, and flexibility. This initiative no
 - [Project Web Page](https://emrecanselvili.wixsite.com/bicsa1)
 
 ## Team Members
-- Ali Emrecan Selvili 202111031 [emreselvili](https://github.com/emreselvili)
+- [Ali Emrecan Selvili](https://github.com/emreselvili) 202111031 [emreselvili](https://github.com/emreselvili)
 - Ege Beçin 202011067 [egebecin](https://github.com/egebecin)
 - Mehmet Efe Kaya 202111024 [MehmetEfeKaya](https://github.com/MehmetEfeKaya)
 - Yusuf Tuna Üner 202011077 [Tunauner](https://github.com/Tunauner)
