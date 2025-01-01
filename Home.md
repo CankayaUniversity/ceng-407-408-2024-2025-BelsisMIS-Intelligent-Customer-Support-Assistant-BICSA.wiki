@@ -2,4 +2,4 @@
 
 ## Project Description
 
-## Proje Ekibi
+## TEAM MEMBERS
