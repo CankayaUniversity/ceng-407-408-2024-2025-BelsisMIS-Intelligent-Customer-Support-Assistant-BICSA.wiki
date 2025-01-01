@@ -77,9 +77,9 @@
 
 ## Software Requirements Specification (SRS)
 
-### 1. Introduction
+# ### 1. Introduction
 
-#### 1.1 Purpose
+## #### 1.1 Purpose
 
 The purpose of this document is to provide a detailed Software Requirements Specification
 (SRS) for the development of an AI-powered chatbot for BELSİS.NET. The chatbot aims to
@@ -95,7 +95,7 @@ streamlined communication, enhanced user satisfaction, and a significant reducti
 operational costs. This initiative also aligns with global trends in e-governance, promoting
 accessibility and efficiency.
 
-#### 1.2 Scope
+## #### 1.2 Scope
 
 The AI chatbot is designed to support all modules of BELSİS.NET, a comprehensive ERP
 software system used by over 150 of municipalities in Turkey. The chatbot will leverage
@@ -111,7 +111,7 @@ inconsistent answers, providing municipalities with a scalable, efficient, and u
 solution. The project has no significant business or technical constraints in terms of budget,
 timeline, or technology stack, offering a flexible framework for development.
 
-#### 1.3 Glossary
+## #### 1.3 Glossary
 
 - **BELSİS.NET** : An ERP system for municipal management.
 - Level 0 Support: Basic level of support, handling common and repetitive inquiries
@@ -125,7 +125,7 @@ timeline, or technology stack, offering a flexible framework for development.
 - PostgreSQL: An advanced, open-source relational database [3].
 - Jira: Jira is a tool for managing projects and tracking tasks efficiently.
 
-#### 1.5 Overview of the Document
+## #### 1.4 Overview of the Document
 
 This document is structured to describe the functional and non-functional requirements of the
 chatbot. Section 2 provides an overview of the system, including its perspective, user
