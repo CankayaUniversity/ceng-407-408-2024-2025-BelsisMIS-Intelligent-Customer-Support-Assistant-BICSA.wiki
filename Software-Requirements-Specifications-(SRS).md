@@ -315,9 +315,9 @@ Flow:
 
 #### 3. Chatbot Processes the Query: parses the user's query and matches it to relevant
 
-```
-modules or topics in its database.
-```
+
+modules or topics in its database.<br>
+
 #### 4. Chatbot prepares and provides a step-by-step Solution : The chatbot generates a
 
 ```
