@@ -113,7 +113,7 @@ timeline, or technology stack, offering a flexible framework for development.
 
 ##  1.3 Glossary
 
-- **BELSİS.NET** : An ERP system for municipal management.
+- BELSİS.NET : An ERP system for municipal management.
 - Level 0 Support: Basic level of support, handling common and repetitive inquiries
     [1].
 - ERP (Enterprise Resource Planning): A software suite for managing business
