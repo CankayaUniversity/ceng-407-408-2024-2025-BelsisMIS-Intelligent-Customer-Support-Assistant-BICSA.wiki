@@ -104,7 +104,7 @@ address 70% of user inquiries that are currently handled through phone calls. It
 with the BELSİS.NET platform, transitioning from outdated ASP technologies to a modern
 open-source AI foundation, with flexibility for database selection (e.g., PostgreSQL). The
 chatbot’s features include natural language processing, automated text-to-specification
-transformation, and support for both web and mobile platforms.
+transformation, and support for web platforms.
 
 The chatbot addresses inefficiencies in user support, such as slow response times and
 inconsistent answers, providing municipalities with a scalable, efficient, and user-friendly
