@@ -616,8 +616,7 @@ The backend system shall incorporate a modular architecture, allowing seamless u
 feature expansions. Additionally, the integration of advanced AI libraries, such as
 
 
-TensorFlow or PyTorch, will provide a robust framework for natural language understanding
-and contextual analysis.
+Google’s Gemini API will provide a robust framework for natural language understanding and contextual analysis, enabling efficient and scalable AI-driven interactions.
 
 ## 4.1 Technology Stack
 
