@@ -635,11 +635,7 @@ Google’s Gemini API will provide a robust framework for natural language under
 
 ## 4.3 API’s
 
-During the integration phase of the Level 0 AI-powered user support chatbot, custom APIs
-will be developed to ensure seamless communication between the chatbot and the existing
-Belsis.NET system. The new APIs will be designed to meet the scalability and security
-requirements of the system, allowing the chatbot to access relevant data in real-time while
-maintaining strict compliance with data privacy regulations.
+During the integration phase of the Level 0 AI-powered user support chatbot, Google's Gemini API will be integrated to ensure seamless communication between the chatbot and the existing Belsis.NET system. The API implementation will be designed to meet the scalability and security requirements of the system, enabling the chatbot to retrieve and process relevant data in real-time using the RAG approach while maintaining strict compliance with data privacy regulations.
 
 ## 4.4 AI Model
 
