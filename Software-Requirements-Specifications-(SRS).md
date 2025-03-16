@@ -621,7 +621,7 @@ and contextual analysis.
 
 ## 4.1 Technology Stack
 
-- Frontend: React for web interfaces, Flutter for mobile.
+- Frontend: React for web interfaces.
 - Backend: The chatbot system is planned to be developed using Python with FastAPI
     for AI integration; however, considering the existing infrastructure, a .NET-based
     implementation is also being evaluated as a potential alternative.
@@ -645,15 +645,7 @@ maintaining strict compliance with data privacy regulations.
 
 ## 4.4 AI Model
 
-For the development of the user support chatbot, the chosen AI model will leverage Natural
-Language Processing (NLP) capabilities to understand and respond to user queries
-effectively. Considering the project requirements, options like OpenAI's GPT series, Google
-Dialogflow, or open-source Transformer models such as BERT or DistilBERT will be
-evaluated. These models offer robust language understanding and flexibility, enabling
-seamless integration with the existing ASP-based Belsis.NET system. The selected model
-will be fine-tuned using domain-specific data to ensure accurate and context-aware responses.
-This approach guarantees a scalable and efficient solution, capable of meeting the evolving
-needs of the municipality's digital infrastructure.
+For the development of the user support chatbot, the chosen AI model will leverage Natural Language Processing (NLP) capabilities to understand and respond to user queries effectively. Considering the project requirements, Google's Gemini AI has been chosen due to its advanced NLP capabilities, offering robust language understanding and seamless integration with the existing ASP-based Belsis.NET system. Gemini AI stands out with its multimodal capabilities, advanced contextual understanding, and efficient processing, making it well-suited for dynamic and interactive user support applications. The selected model will utilize Retrieval-Augmented Generation (RAG) with domain-specific data to ensure accurate and context-aware responses. This approach guarantees a scalable and efficient solution, capable of meeting the evolving needs of the municipality's digital infrastructure.
 
 The chatbot will follow robust security protocols to protect data and ensure reliable
 operation:
@@ -666,16 +658,14 @@ operation:
     - OAuth 2.0 or JWT will verify user identities, and RBAC will limit access
        based on user roles.
 - Data Privacy Compliance:
-    - The chatbot will adhere to data protection laws, such as KVKK, to ensure
-       responsible data handling.
+    - The chatbot will adhere to data protection laws, such as KVKK, ensuring responsible data retrieval and processing without storing sensitive   information.
 - API Security:
-    - APIs will use keys, rate limits, and input validation to prevent unauthorized
-       access and mitigate risks.
+    - APIs will use authentication keys, rate limits, and input validation to prevent unauthorized access. Additionally, query filtering and source validation will be implemented to ensure only trusted data is retrieved in the RAG process.
 - Audit and Monitoring:
     o Logs will be maintained for audits, and real-time monitoring will detect
        potential security threats.
 - Bot Protection:
-    o Anti-bot measures like CAPTCHA will safeguard against malicious activities.
+    o Built-in security features of Gemini AI, combined with anti-bot measures like CAPTCHA, will help safeguard against malicious activities.
 
 # 5. Risk Management
 
