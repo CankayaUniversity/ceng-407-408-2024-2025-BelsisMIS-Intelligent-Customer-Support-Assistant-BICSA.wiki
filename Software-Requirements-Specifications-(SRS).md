@@ -623,8 +623,7 @@ and contextual analysis.
 
 - Frontend: React for web interfaces.
 - Backend: The chatbot system is planned to be developed using Python with FastAPI
-    for AI integration; however, considering the existing infrastructure, a .NET-based
-    implementation is also being evaluated as a potential alternative.
+    for AI integration.
 - Database: PostgreSQL for data storage and management.
 - Hosting: Local deployment on dedicated servers with containerized deployment using
     Docker
