@@ -662,10 +662,10 @@ operation:
 - API Security:
     - APIs will use authentication keys, rate limits, and input validation to prevent unauthorized access. Additionally, query filtering and source validation will be implemented to ensure only trusted data is retrieved in the RAG process.
 - Audit and Monitoring:
-    o Logs will be maintained for audits, and real-time monitoring will detect
+    - Logs will be maintained for audits, and real-time monitoring will detect
        potential security threats.
 - Bot Protection:
-    o Built-in security features of Gemini AI, combined with anti-bot measures like CAPTCHA, will help safeguard against malicious activities.
+    - Built-in security features of Gemini AI, combined with anti-bot measures like CAPTCHA, will help safeguard against malicious activities.
 
 # 5. Risk Management
 
