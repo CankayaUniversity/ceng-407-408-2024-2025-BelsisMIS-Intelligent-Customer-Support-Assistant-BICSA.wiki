@@ -206,7 +206,8 @@ A test fails if:
 | **Purpose**       | Test if chatbot can infer intent from vague input |
 | **Requirements**  | 3.1.4.1 |
 | **Priority**      | High |
-| **Estimated Time**| 4 Minutes |
+| **Estimated Time Needed**| 4 Minutes |
+| **Dependency**| None |
 | **Setup**         | HTML content loaded with topic coverage across modules |
 | **Procedure**     | [A01] User enters the prompt: "I'm having trouble with reports." |
 |                  | [V01] Chatbot infers the user is referring to report generation |
@@ -222,7 +223,8 @@ A test fails if:
 | **Purpose**       | Test whether the chatbot can resolve multiple entities |
 | **Requirements**  | 3.1.4.3 |
 | **Priority**      | Medium |
-| **Estimated Time**| 5 Minutes |
+| **Estimated Time Needed**| 5 Minutes |
+| **Dependency**| None |
 | **Setup**         | Load HTML doc with sections on "Password Reset" and "Support" |
 | **Procedure**     | [A01] User enters: "Can I reset my password and contact support?" |
 |                  | [V01] Chatbot extracts both entities |
@@ -238,7 +240,8 @@ A test fails if:
 | **Purpose**       | Test heading-based retrieval |
 | **Requirements**  | 3.1.4.5 |
 | **Priority**      | High |
-| **Estimated Time**| 3 Minutes |
+| **Estimated Time Needed**| 3 Minutes |
+| **Dependency**| None |
 | **Setup**         | HTML contains `<h2>How to upload a document</h2>` |
 | **Procedure**     | [A01] User enters: "How can I upload documents?" |
 |                  | [V01] Chatbot locates heading in KB |
@@ -254,7 +257,8 @@ A test fails if:
 | **Purpose**       | Test retrieval from paragraph-level, not heading-based |
 | **Requirements**  | 3.1.4.5 |
 | **Priority**      | Medium |
-| **Estimated Time**| 3 Minutes |
+| **Estimated Time Needed**| 3 Minutes |
+| **Dependency**| None |
 | **Setup**         | HTML document contains embedded paragraph on export limits |
 | **Procedure**     | [A01] User asks: "Is there a size limit when exporting files?" |
 |                  | [V01] Chatbot searches non-header content |
@@ -270,8 +274,9 @@ A test fails if:
 | **Purpose**       | Ensure chatbot’s reply is grammatically correct and readable |
 | **Requirements**  | 3.1.4.3 |
 | **Priority**      | High |
-| **Estimated Time**| 2 Minutes |
-| **Setup**         | Knowledge base loaded |
+| **Estimated Time Needed**| 2 Minutes |
+| **Dependency**| None |
+| **Setup**         | Knowladge base loaded |
 | **Procedure**     | [A01] User enters: "What does the red button do?" |
 |                  | [V01] Chatbot analyzes intent and locates related info |
 |                  | [V02] Chatbot responds in full, coherent sentences |
@@ -286,7 +291,8 @@ A test fails if:
 | **Purpose**       | Ensure chatbot handles multi-part queries completely |
 | **Requirements**  | 3.1.4.3 |
 | **Priority**      | Medium |
-| **Estimated Time**| 3 Minutes |
+| **Estimated Time Needed**| 3 Minutes |
+| **Dependency**| None |
 | **Setup**         | HTML has info on password reset and email change |
 | **Procedure**     | [A01] User asks: "How do I reset my password and change my email?" |
 |                  | [V01] Chatbot parses both tasks |
@@ -302,7 +308,8 @@ A test fails if:
 | **Purpose**       | Validate inline reference to a section |
 | **Requirements**  | 3.1.4.5 |
 | **Priority**      | High |
-| **Estimated Time**| 3 Minutes |
+| **Estimated Time Needed**| 3 Minutes |
+| **Dependency**| None |
 | **Setup**         | HTML contains section "Exporting Reports" |
 | **Procedure**     | [A01] User enters: "How can I export reports?" |
 |                  | [V01] Chatbot finds relevant section |
@@ -318,7 +325,8 @@ A test fails if:
 | **Purpose**       | Reference two HTML sections in one response |
 | **Requirements**  | 3.1.4.5 |
 | **Priority**      | Medium |
-| **Estimated Time**| 3 Minutes |
+| **Estimated Time Needed**| 3 Minutes |
+| **Dependency**| None |
 | **Setup**         | HTML contains "Data Export" and "Email Reports" sections |
 | **Procedure**     | [A01] User enters: "How can I export reports?" |
 |                  | [V01] Chatbot finds both relevant sections |
@@ -334,7 +342,8 @@ A test fails if:
 | **Purpose**       | Test context management with follow-up prompts |
 | **Requirements**  | 3.1.4.5 |
 | **Priority**      | High |
-| **Estimated Time**| 4 Minutes |
+| **Estimated Time Needed**| 4 Minutes |
+| **Dependency**| None |
 | **Setup**         | HTML includes user profile and password management |
 | **Procedure**     | [A01] User enters: "How do I change my email?" |
 |                  | [V01] Chatbot responds with correct steps |
@@ -351,7 +360,8 @@ A test fails if:
 | **Purpose**       | Verify chatbot retains context for multiple exchanges |
 | **Requirements**  | 3.1.4.5 |
 | **Priority**      | Medium |
-| **Estimated Time**| 4 Minutes |
+| **Estimated Time Needed**| 4 Minutes |
+| **Dependency**| None |
 | **Setup**         | Simulate 3-question user session |
 | **Procedure**     | [A01] User: "How do I create a report?" |
 |                  | [V01] Chatbot replies |
