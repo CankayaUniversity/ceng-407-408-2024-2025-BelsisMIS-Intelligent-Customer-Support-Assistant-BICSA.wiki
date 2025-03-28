@@ -189,7 +189,8 @@ A test fails if:
 | **Purpose**       | Test if chatbot can understand a clearly-intentioned question |
 | **Requirements**  | 3.1.4.1 |
 | **Priority**      | High |
-| **Estimated Time**| 3 Minutes |
+| **Estimated Time Needed**| 3 Minutes |
+| **Dependency**| Knowledge base must be loaded with HTML docs |
 | **Setup**         | HTML includes section: *"How to log in to the system"* |
 | **Procedure**     | [A01] User enters the prompt: "How do I log in to the system?" |
 |                  | [V01] Chatbot matches prompt to relevant HTML section |
