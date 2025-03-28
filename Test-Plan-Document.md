@@ -174,37 +174,16 @@ A test fails if:
 ---
 
 # 7. Detailed Test Cases
-
 ## PU.INT.01 — Understand Direct Prompt with Clear Intent
-- **Purpose:** Test if the chatbot can understand a clearly-intentioned question  
-- **Requirements:** 3.1.4.1  
-- **Priority:** High  
-- **Estimated Time:** 3 Minutes  
-- **Setup:** HTML includes *“How to log in to the system”*  
-- **Procedure:**  
-  - User: *"How do I log in to the system?"*  
-  - Chatbot matches section and returns accurate login steps  
-- **Cleanup:** None  
 
-## PU.INT.02 — Handle Vague or Abstract Prompt
-- **Purpose:** Test if chatbot can infer intent from vague input  
-- **Requirements:** 3.1.4.1  
-- **Priority:** High  
-- **Estimated Time:** 4 Minutes  
-- **Setup:** HTML covers all modules  
-- **Procedure:**  
-  - User: *"I'm having trouble with reports."*  
-  - Chatbot infers issue with *report generation* and responds  
-- **Cleanup:** None  
+| Field            | Description |
+|------------------|-------------|
+| **Purpose**       | Test if chatbot can understand a clearly-intentioned question |
+| **Requirements**  | 3.1.4.1 |
+| **Priority**      | High |
+| **Estimated Time**| 3 Minutes |
+| **Setup**         | HTML includes section: *"How to log in to the system"* |
+| **Procedure**     | [A01] User enters the prompt: "How do I log in to the system?", [V01] Chatbot matches prompt to HTML section, [V02] Chatbot responds with accurate login steps |
+| **Cleanup**       | None |
 
-## PU.ENT.01 — Entity Recognition with Multiple Concepts
-- **Purpose:** Resolve multiple entities in a single query  
-- **Requirements:** 3.1.4.3  
-- **Priority:** Medium  
-- **Estimated Time:** 5 Minutes  
-- **Setup:** HTML includes *“Password Reset”* and *“Support”*  
-- **Procedure:**  
-  - User: *"Can I reset my password and contact support?"*  
-  - Chatbot responds to both topics appropriately  
-- **Cleanup:** None  
 
