@@ -121,13 +121,13 @@ A test fails if:
 ## 6.1 Prompt Understanding (PU)
 
 ### 6.1.1 Subfeatures to be tested
-- PU.INT – Intent Detection  
-- PU.ENT – Entity Recognition  
+- PU.INT – Intent Detection: The chatbot correctly identifies the user’s goal or information need.
+- PU.ENT – Entity Recognition: The chatbot detects and isolates important entities within the input prompt.
 
 ### 6.1.2 Test Cases
 | TC ID     | Requirements          | Priority | Scenario Description                                    |
 |----------|-----------------------|----------|---------------------------------------------------------|
-| PU.INT.01 | 3.1.4.1 – Inquiry     | H        | User asks a direct question based on a KB heading       |
+| PU.INT.01 | 3.1.4.1 – Inquiry Resolution [1]    | H        | User asks a direct question based on a KB heading       |
 | PU.INT.02 | 3.1.4.1 – Inquiry     | H        | User asks an abstract/vague question                    |
 | PU.ENT.01 | 3.1.4.3 – AI Response | M        | User includes multiple entities, chatbot resolves both  |
 
