@@ -127,9 +127,9 @@ A test fails if:
 ### 6.1.2 Test Cases
 | TC ID     | Requirements          | Priority | Scenario Description                                    |
 |----------|-----------------------|----------|---------------------------------------------------------|
-| PU.INT.01 | 3.1.4.1 – User Inquiry Resolution [1]    | H        | User asks a direct question based on a KB heading       |
-| PU.INT.02 | 3.1.4.1 – User Inquiry Resolution [1]     | H        | User asks an abstract/vague question                    |
-| PU.ENT.01 | 3.1.4.3 – AI-Based Text Response [1] | M        | User includes multiple entities, chatbot resolves both  |
+| PU.INT.01 | 3.1.4.1 – User Inquiry Resolution [1]    | H        | User asks a direct question based on a KB heading in the KB      |
+| PU.INT.02 | 3.1.4.1 – User Inquiry Resolution [1]     | H        | User asks an abstract/vague question to see if chatbot guesses intent                   |
+| PU.ENT.01 | 3.1.4.3 – AI-Based Text Response [1] | M        | User includes multiple entities, chatbot should resolve them correctly  |
 
 ## 6.2 Knowledge Retrieval (KR)
 
@@ -140,25 +140,25 @@ A test fails if:
 ### 6.2.2 Test Cases
 | TC ID     | Requirements          | Priority | Scenario Description                                    |
 |----------|-----------------------|----------|---------------------------------------------------------|
-| KR.HDR.01 | 3.1.4.5 – Guidance    | H        | Ask a question that maps to an HTML heading             |
-| KR.SEQ.01 | 3.1.4.5 – Guidance    | M        | Ask a question requiring scanning paragraph content     |
+| KR.HDR.01 | 3.1.4.5 – Step-by-Step Guidance [1]   | H        | Ask a question that maps to an HTML heading             |
+| KR.SEQ.01 | 3.1.4.5 – Step-by-Step Guidance [1]   | M        | Ask a question that requires scanning paragraph text     |
 
 ## 6.3 Response Generation (RG)
 
 ### 6.3.1 Subfeatures to be tested
-- RG.COH – Coherent Response  
-- RG.COMP – Complete Answer  
+- RG.COH – Coherent Response: Response must be grammatically correct and readable.  
+- RG.COMP – Complete Answer: Covers all parts of a multi-part question.  
 
 ### 6.3.2 Test Cases
 | TC ID      | Requirements          | Priority | Scenario Description                                |
 |-----------|-----------------------|----------|-----------------------------------------------------|
-| RG.COH.01 | 3.1.4.3 – AI Response | H        | Check if response is grammatically coherent         |
-| RG.COMP.01| 3.1.4.3 – AI Response | M        | Check if chatbot answers multi-part question fully  |
+| RG.COH.01 | 3.1.4.3 – AI-Based Text Response [1]  | H        | Provide a prompt and evaluate the linguistic quality of the output        |
+| RG.COMP.01| 3.1.4.3 – AI-Based Text Response [1] | M        | Ask a two-part question; chatbot should answer both parts clearly  |
 
 ## 6.4 Source Reference Inclusion (SR)
 
 ### 6.4.1 Subfeatures to be tested
-- SR.INL – Inline References  
+- SR.INL – Inline References: Include direct reference (e.g., “As described under section 4.1”).  
 
 ### 6.4.2 Test Cases
 | TC ID      | Requirements          | Priority | Scenario Description                                            |
