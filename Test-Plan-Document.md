@@ -243,7 +243,7 @@ A test fails if:
 
 ---
 
-## 7.1PU.INT.02 — Handle Vague or Abstract Prompt
+## 7.1 PU.INT.02 — Handle Vague or Abstract Prompt
 
 | Field            | Description |
 |------------------|-------------|
