@@ -134,8 +134,8 @@ A test fails if:
 ## 6.2 Knowledge Retrieval (KR)
 
 ### 6.2.1 Subfeatures to be tested
-- KR.HDR – Heading-Based Retrieval  
-- KR.SEQ – Sequential Scanning Retrieval  
+- KR.HDR – Heading-Based Retrieval: Retrieve based on HTML headings.  
+- KR.SEQ – Sequential Scanning: Scan full document for matching content beyond headers. 
 
 ### 6.2.2 Test Cases
 | TC ID     | Requirements          | Priority | Scenario Description                                    |
@@ -169,14 +169,14 @@ A test fails if:
 ## 6.5 Session Context Management (SCM)
 
 ### 6.5.1 Subfeatures to be tested
-- SCM.FUP – Follow-Up Prompt Resolution  
-- SCM.MUL – Multi-turn Session Handling  
+- SCM.FUP – Follow-Up Prompt Resolution: Chatbot retains context of previous message.  
+- SCM.MUL – Multi-turn Sessions: Handles 3+ interactions with consistent context.  
 
 ### 6.5.2 Test Cases
 | TC ID       | Requirements          | Priority | Scenario Description                                      |
 |-------------|-----------------------|----------|-----------------------------------------------------------|
-| SCM.FUP.01  | 3.1.4.5 – [1]   | H        | Follow-up question using pronouns                         |
-| SCM.MUL.01  | 3.1.4.5 – [1]    | M        | Multi-turn dialog flow with retained context              |
+| SCM.FUP.01  | 3.1.4.5 – -Step-by-Step Guidance [1]   | H        | Ask follow-up question using pronouns or ellipsis                         |
+| SCM.MUL.01  | 3.1.4.5 – Step-by-Step Guidance [1]    | M        | Conduct a 3-turn conversation and check for context retention              |
 
 ---
 
