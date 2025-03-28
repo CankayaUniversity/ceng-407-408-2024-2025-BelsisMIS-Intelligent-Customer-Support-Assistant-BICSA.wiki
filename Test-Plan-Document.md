@@ -58,18 +58,18 @@
      - 6.5.1 Subfeatures to be tested
      - 6.5.2 Test Cases
 
-## 7. Detailed Test Cases
-- 7.1 PU.INT.01 — Understand Direct Prompt with Clear Intent  
-- 7.1 PU.INT.02 — Handle Vague or Abstract Prompt  
-- 7.2 PU.ENT.01 — Entity Recognition with Multiple Concepts  
-- 7.3 KR.HDR.01 — Match Prompt to HTML Heading  
-- 7.4 KR.SEQ.01 — Sequential Scanning Retrieval  
-- 7.5 RG.COH.01 — Generate Coherent Response  
-- 7.6 RG.COMP.01 — Multi-Part Answer Completion  
-- 7.7 SR.INL.01 — Inline Reference in Response  
-- 7.7 SR.INL.02 — Inline Reference for Multiple Sections  
-- 7.8 SCM.FUP.01 — Handle Follow-Up Prompt  
-- 7.9 SCM.MUL.01 — Multi-Turn Conversation with Context  
+7. **Detailed Test Cases**
+   - 7.1 PU.INT.01 — Understand Direct Prompt with Clear Intent  
+   - 7.1 PU.INT.02 — Handle Vague or Abstract Prompt  
+   - 7.2 PU.ENT.01 — Entity Recognition with Multiple Concepts  
+   - 7.3 KR.HDR.01 — Match Prompt to HTML Heading  
+   - 7.4 KR.SEQ.01 — Sequential Scanning Retrieval  
+   - 7.5 RG.COH.01 — Generate Coherent Response  
+   - 7.6 RG.COMP.01 — Multi-Part Answer Completion  
+   - 7.7 SR.INL.01 — Inline Reference in Response  
+   - 7.7 SR.INL.02 — Inline Reference for Multiple Sections  
+   - 7.8 SCM.FUP.01 — Handle Follow-Up Prompt  
+   - 7.9 SCM.MUL.01 — Multi-Turn Conversation with Context  
 
 
 ---
