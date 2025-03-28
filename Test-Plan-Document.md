@@ -58,7 +58,10 @@ Version No | Description of Changes | Date
 -- | -- | --
 1.0 | Initial version of the test plan | March 24, 2025
 
-</body></html><!--EndFragment-->
+
+<hr>
+<h1>7. Detailed Test Cases</h1>
+<p>(Tüm detaylı test case’leri de buraya markdown formatında bölümler halinde ekleyeceğim. Karakter limiti nedeniyle ayrı adımda devam edeceğim.)</p></body></html><!--EndFragment-->
 </body>
 </html># ÇANKAYA UNIVERSITY  
 ## FACULTY OF ENGINEERING  
@@ -118,3 +121,123 @@ This test plan applies to all chatbot components interacting with the knowledge 
 | TC      | Test Case                           |
 | AI      | Artificial Intelligence             |
 | NL      | Natural Language                    |
+
+---
+
+# 2. Features to be Tested
+
+## 2.1 Prompt Understanding (PU)  
+The chatbot should be able to parse and understand the intent of user input using natural language processing (NLP) techniques.
+
+## 2.2 Knowledge Retrieval (KR)  
+The chatbot should extract relevant information from the uploaded HTML documents (knowledge base) based on the user's query.
+
+## 2.3 Response Generation (RG)  
+The chatbot should provide human-like, coherent, and accurate responses grounded in the knowledge base content.
+
+## 2.4 Source Reference Inclusion (SR)  
+The chatbot should reference specific sections of the knowledge base (e.g., using anchor tags or headings) to justify its response.
+
+## 2.5 Session Context Management (SCM)  
+The chatbot should maintain context within a session and provide follow-up answers based on previous interactions.
+
+---
+
+# 3. Features Not to Be Tested
+
+- External API integrations (not part of current implementation)  
+- User login mechanisms (not part of current implementation)  
+- Multilingual support (limited to Turkish for this phase)  
+
+---
+
+# 4. Item Pass/Fail Criteria
+
+A test passes if the chatbot provides an accurate, relevant, and traceable response based on the knowledge base content.
+
+A test fails if:  
+- The chatbot gives irrelevant or hallucinated content  
+- No citation/reference to HTML document is included  
+- The prompt is misunderstood  
+
+## 4.1 Exit Criteria
+
+- 100% of the test cases executed  
+- At least 95% test case pass rate  
+- All high and medium priority test cases must pass  
+
+---
+
+# 5. References
+
+[1] Ali Emrecan Selvili, Ahmet Selçuk Özdil, Ege Beçin, Yusuf Tuna Üner, Mehmet Efe Kaya, Software Requirements Specification (SRS) for Level-0 Support Chatbot for BelsisMIS, Çankaya University, March 2025.
+
+---
+
+# 6. Test Design Specifications
+
+## 6.1 Prompt Understanding (PU)
+
+### 6.1.1 Subfeatures to be tested
+- **PU.INT** – Intent Detection: The chatbot correctly identifies the user’s goal or information need.  
+- **PU.ENT** – Entity Recognition: The chatbot detects and isolates important entities within the input prompt.  
+
+### 6.1.2 Test Cases
+| TC ID       | Requirements           | Priority | Scenario Description                                               |
+|-------------|------------------------|----------|--------------------------------------------------------------------|
+| PU.INT.01   | 3.1.4.1 – Inquiry Resolution | H        | User asks a direct question based on a heading in the KB           |
+| PU.INT.02   | 3.1.4.1 – Inquiry Resolution | H        | User asks an abstract/vague question; chatbot should infer intent  |
+| PU.ENT.01   | 3.1.4.3 – AI Text Response   | M        | User includes multiple entities; chatbot should resolve them       |
+
+## 6.2 Knowledge Retrieval (KR)
+
+### 6.2.1 Subfeatures to be tested
+- **KR.HDR** – Heading-Based Retrieval  
+- **KR.SEQ** – Sequential Scanning Retrieval  
+
+### 6.2.2 Test Cases
+| TC ID       | Requirements           | Priority | Scenario Description                                               |
+|-------------|------------------------|----------|--------------------------------------------------------------------|
+| KR.HDR.01   | 3.1.4.5 – Step-by-Step Guidance | H        | Ask a question that maps directly to an HTML heading               |
+| KR.SEQ.01   | 3.1.4.5 – Step-by-Step Guidance | M        | Ask a question requiring scanning paragraph text                   |
+
+## 6.3 Response Generation (RG)
+
+### 6.3.1 Subfeatures to be tested
+- **RG.COH** – Coherent Response  
+- **RG.COMP** – Complete Answer  
+
+### 6.3.2 Test Cases
+| TC ID       | Requirements           | Priority | Scenario Description                                               |
+|-------------|------------------------|----------|--------------------------------------------------------------------|
+| RG.COH.01   | 3.1.4.3 – AI Text Response | H        | Evaluate the linguistic quality of the output                      |
+| RG.COMP.01  | 3.1.4.3 – AI Text Response | M        | Ask a two-part question; chatbot answers both clearly              |
+
+## 6.4 Source Reference Inclusion (SR)
+
+### 6.4.1 Subfeatures to be tested
+- **SR.INL** – Inline References in Responses  
+
+### 6.4.2 Test Cases
+| TC ID       | Requirements           | Priority | Scenario Description                                               |
+|-------------|------------------------|----------|--------------------------------------------------------------------|
+| SR.INL.01   | 3.1.4.5 – Step-by-Step Guidance | H        | Include inline mention of section or heading                       |
+| SR.INL.02   | 3.1.4.5 – Step-by-Step Guidance | M        | Reference multiple HTML sections in one response                   |
+
+## 6.5 Session Context Management (SCM)
+
+### 6.5.1 Subfeatures to be tested
+- **SCM.FUP** – Follow-Up Prompt Resolution  
+- **SCM.MUL** – Multi-turn Session Handling  
+
+### 6.5.2 Test Cases
+| TC ID       | Requirements           | Priority | Scenario Description                                               |
+|-------------|------------------------|----------|--------------------------------------------------------------------|
+| SCM.FUP.01  | 3.1.4.5 – Step-by-Step Guidance | H        | Follow-up question using pronouns or ellipsis                      |
+| SCM.MUL.01  | 3.1.4.5 – Step-by-Step Guidance | M        | 3-turn conversation; ensure context is maintained                  |
+
+---
+
+# 7. Detailed Test Cases
+
+(Tüm detaylı test case’leri de buraya markdown formatında bölümler halinde ekleyeceğim. Karakter limiti nedeniyle ayrı adımda devam edeceğim.)
