@@ -21,11 +21,11 @@
 
 # Table of Contents
 
-## 1. Introduction
-- 1.1 Version Control
-- 1.2 Overview
-- 1.3 Scope
-- 1.4 Terminology
+ 1. **Introduction**
+    - 1.1 Version Control
+    - 1.2 Overview
+    - 1.3 Scope
+    - 1.4 Terminology
 
 ## 2. Features to be Tested
 - 2.1 Prompt Understanding (PU)
