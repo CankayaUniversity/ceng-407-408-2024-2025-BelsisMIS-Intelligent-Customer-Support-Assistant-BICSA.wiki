@@ -21,42 +21,42 @@
 
 # Table of Contents
 
- 1. **Introduction**
-    - 1.1 Version Control
-    - 1.2 Overview
-    - 1.3 Scope
-    - 1.4 Terminology
+1. **Introduction**
+   - 1.1 Version Control
+   - 1.2 Overview
+   - 1.3 Scope
+   - 1.4 Terminology
 
-## 2. Features to be Tested
-- 2.1 Prompt Understanding (PU)
-- 2.2 Knowledge Retrieval (KR)
-- 2.3 Response Generation (RG)
-- 2.4 Source Reference Inclusion (SR)
-- 2.5 Session Context Management (SCM)
+2. **Features to be Tested**
+   - 2.1 Prompt Understanding (PU)
+   - 2.2 Knowledge Retrieval (KR)
+   - 2.3 Response Generation (RG)
+   - 2.4 Source Reference Inclusion (SR)
+   - 2.5 Session Context Management (SCM)
 
-## 3. Features Not to Be Tested
+3. **Features Not to Be Tested**
 
-## 4. Item Pass/Fail Criteria
-- 4.1 Exit Criteria
+4. **Item Pass/Fail Criteria**
+    - 4.1 Exit Criteria
 
-## 5. References
+5. **References**
 
-## 6. Test Design Specifications
-- 6.1 Prompt Understanding (PU)
-  - 6.1.1 Subfeatures to be tested
-  - 6.1.2 Test Cases
-- 6.2 Knowledge Retrieval (KR)
-  - 6.2.1 Subfeatures to be tested
-  - 6.2.2 Test Cases
-- 6.3 Response Generation (RG)
-  - 6.3.1 Subfeatures to be tested
-  - 6.3.2 Test Cases
-- 6.4 Source Reference Inclusion (SR)
-  - 6.4.1 Subfeatures to be tested
-  - 6.4.2 Test Cases
-- 6.5 Session Context Management (SCM)
-  - 6.5.1 Subfeatures to be tested
-  - 6.5.2 Test Cases
+6. **Test Design Specifications**
+   - 6.1 Prompt Understanding (PU)
+     - 6.1.1 Subfeatures to be tested
+     - 6.1.2 Test Cases
+   - 6.2 Knowledge Retrieval (KR)
+     - 6.2.1 Subfeatures to be tested
+     - 6.2.2 Test Cases
+   - 6.3 Response Generation (RG)
+     - 6.3.1 Subfeatures to be tested
+     - 6.3.2 Test Cases
+   - 6.4 Source Reference Inclusion (SR)
+     - 6.4.1 Subfeatures to be tested
+     - 6.4.2 Test Cases
+   - 6.5 Session Context Management (SCM)
+     - 6.5.1 Subfeatures to be tested
+     - 6.5.2 Test Cases
 
 ## 7. Detailed Test Cases
 - 7.1 PU.INT.01 — Understand Direct Prompt with Clear Intent  
