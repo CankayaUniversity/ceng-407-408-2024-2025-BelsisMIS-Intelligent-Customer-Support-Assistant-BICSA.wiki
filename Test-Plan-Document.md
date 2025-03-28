@@ -163,8 +163,8 @@ A test fails if:
 ### 6.4.2 Test Cases
 | TC ID      | Requirements          | Priority | Scenario Description                                            |
 |-----------|-----------------------|----------|-----------------------------------------------------------------|
-| SR.INL.01 | 3.1.4.5 – Guidance    | H        | Include inline mention of relevant section                      |
-| SR.INL.02 | 3.1.4.5 – Guidance    | M        | Reference two sections in a single response                    |
+| SR.INL.01 | 3.1.4.5 – [1]    | H        | Answer includes inline mention of section or heading                      |
+| SR.INL.02 | 3.1.4.5 – [1]    | M        | Chatbot references two or more relevant HTML sections in a single response                    |
 
 ## 6.5 Session Context Management (SCM)
 
@@ -175,8 +175,8 @@ A test fails if:
 ### 6.5.2 Test Cases
 | TC ID       | Requirements          | Priority | Scenario Description                                      |
 |-------------|-----------------------|----------|-----------------------------------------------------------|
-| SCM.FUP.01  | 3.1.4.5 – Guidance    | H        | Follow-up question using pronouns                         |
-| SCM.MUL.01  | 3.1.4.5 – Guidance    | M        | Multi-turn dialog flow with retained context              |
+| SCM.FUP.01  | 3.1.4.5 – [1]   | H        | Follow-up question using pronouns                         |
+| SCM.MUL.01  | 3.1.4.5 – [1]    | M        | Multi-turn dialog flow with retained context              |
 
 ---
 
