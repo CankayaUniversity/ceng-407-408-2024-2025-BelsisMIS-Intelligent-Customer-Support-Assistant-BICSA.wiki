@@ -136,4 +136,75 @@ A test fails if:
 | KR.HDR.01 | 3.1.4.5 – Guidance    | H        | Ask a question that maps to an HTML heading             |
 | KR.SEQ.01 | 3.1.4.5 – Guidance    | M        | Ask a question requiring scanning paragraph content     |
 
-_(devamı aşağıda...)_
+## 6.3 Response Generation (RG)
+
+### 6.3.1 Subfeatures to be tested
+- RG.COH – Coherent Response  
+- RG.COMP – Complete Answer  
+
+### 6.3.2 Test Cases
+| TC ID      | Requirements          | Priority | Scenario Description                                |
+|-----------|-----------------------|----------|-----------------------------------------------------|
+| RG.COH.01 | 3.1.4.3 – AI Response | H        | Check if response is grammatically coherent         |
+| RG.COMP.01| 3.1.4.3 – AI Response | M        | Check if chatbot answers multi-part question fully  |
+
+## 6.4 Source Reference Inclusion (SR)
+
+### 6.4.1 Subfeatures to be tested
+- SR.INL – Inline References  
+
+### 6.4.2 Test Cases
+| TC ID      | Requirements          | Priority | Scenario Description                                            |
+|-----------|-----------------------|----------|-----------------------------------------------------------------|
+| SR.INL.01 | 3.1.4.5 – Guidance    | H        | Include inline mention of relevant section                      |
+| SR.INL.02 | 3.1.4.5 – Guidance    | M        | Reference two sections in a single response                    |
+
+## 6.5 Session Context Management (SCM)
+
+### 6.5.1 Subfeatures to be tested
+- SCM.FUP – Follow-Up Prompt Resolution  
+- SCM.MUL – Multi-turn Session Handling  
+
+### 6.5.2 Test Cases
+| TC ID       | Requirements          | Priority | Scenario Description                                      |
+|-------------|-----------------------|----------|-----------------------------------------------------------|
+| SCM.FUP.01  | 3.1.4.5 – Guidance    | H        | Follow-up question using pronouns                         |
+| SCM.MUL.01  | 3.1.4.5 – Guidance    | M        | Multi-turn dialog flow with retained context              |
+
+---
+
+# 7. Detailed Test Cases
+
+## PU.INT.01 — Understand Direct Prompt with Clear Intent
+- **Purpose:** Test if the chatbot can understand a clearly-intentioned question  
+- **Requirements:** 3.1.4.1  
+- **Priority:** High  
+- **Estimated Time:** 3 Minutes  
+- **Setup:** HTML includes *“How to log in to the system”*  
+- **Procedure:**  
+  - User: *"How do I log in to the system?"*  
+  - Chatbot matches section and returns accurate login steps  
+- **Cleanup:** None  
+
+## PU.INT.02 — Handle Vague or Abstract Prompt
+- **Purpose:** Test if chatbot can infer intent from vague input  
+- **Requirements:** 3.1.4.1  
+- **Priority:** High  
+- **Estimated Time:** 4 Minutes  
+- **Setup:** HTML covers all modules  
+- **Procedure:**  
+  - User: *"I'm having trouble with reports."*  
+  - Chatbot infers issue with *report generation* and responds  
+- **Cleanup:** None  
+
+## PU.ENT.01 — Entity Recognition with Multiple Concepts
+- **Purpose:** Resolve multiple entities in a single query  
+- **Requirements:** 3.1.4.3  
+- **Priority:** Medium  
+- **Estimated Time:** 5 Minutes  
+- **Setup:** HTML includes *“Password Reset”* and *“Support”*  
+- **Procedure:**  
+  - User: *"Can I reset my password and contact support?"*  
+  - Chatbot responds to both topics appropriately  
+- **Cleanup:** None  
+
