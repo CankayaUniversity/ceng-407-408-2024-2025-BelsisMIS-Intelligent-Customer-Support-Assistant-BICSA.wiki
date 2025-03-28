@@ -188,6 +188,20 @@ A test fails if:
 |                  | [V02] Chatbot responds with accurate login steps |
 | **Cleanup**       | None |
 
+## PU.INT.02 — Handle Vague or Abstract Prompt
+
+| Field            | Description |
+|------------------|-------------|
+| **Purpose**       | Test if chatbot can infer intent from vague input |
+| **Requirements**  | 3.1.4.1 |
+| **Priority**      | High |
+| **Estimated Time**| 4 Minutes |
+| **Setup**         | HTML content loaded with topic coverage across modules |
+| **Procedure**     | [A01] User enters the prompt: "I'm having trouble with reports." |
+|                  | [V01] Chatbot infers the user is referring to report generation |
+|                  | [V02] Chatbot provides appropriate guidance from knowledge base |
+| **Cleanup**       | None |
+
 
 
 
