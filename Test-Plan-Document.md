@@ -182,7 +182,7 @@ A test fails if:
 
 # 7. Detailed Test Cases
 
-## PU.INT.01 — Understand Direct Prompt with Clear Intent
+## 7.1 PU.INT.01 — Understand Direct Prompt with Clear Intent
 
 | Field            | Description |
 |------------------|-------------|
@@ -199,7 +199,7 @@ A test fails if:
 
 ---
 
-## PU.INT.02 — Handle Vague or Abstract Prompt
+## 7.1PU.INT.02 — Handle Vague or Abstract Prompt
 
 | Field            | Description |
 |------------------|-------------|
@@ -215,7 +215,7 @@ A test fails if:
 
 ---
 
-## PU.ENT.01 — Entity Recognition with Multiple Concepts
+## 7.2 PU.ENT.01 — Entity Recognition with Multiple Concepts
 
 | Field            | Description |
 |------------------|-------------|
@@ -231,7 +231,7 @@ A test fails if:
 
 ---
 
-## KR.HDR.01 — Match Prompt to HTML Heading
+## 7.3 KR.HDR.01 — Match Prompt to HTML Heading
 
 | Field            | Description |
 |------------------|-------------|
@@ -247,7 +247,7 @@ A test fails if:
 
 ---
 
-## KR.SEQ.01 — Sequential Scanning Retrieval
+## 7.4 KR.SEQ.01 — Sequential Scanning Retrieval
 
 | Field            | Description |
 |------------------|-------------|
@@ -263,7 +263,7 @@ A test fails if:
 
 ---
 
-## RG.COH.01 — Generate Coherent Response
+## 7.5 RG.COH.01 — Generate Coherent Response
 
 | Field            | Description |
 |------------------|-------------|
@@ -279,7 +279,7 @@ A test fails if:
 
 ---
 
-## RG.COMP.01 — Multi-Part Answer Completion
+## 7.6 RG.COMP.01 — Multi-Part Answer Completion
 
 | Field            | Description |
 |------------------|-------------|
@@ -295,7 +295,7 @@ A test fails if:
 
 ---
 
-## SR.INL.01 — Inline Reference in Response
+## 7.7 SR.INL.01 — Inline Reference in Response
 
 | Field            | Description |
 |------------------|-------------|
@@ -311,7 +311,7 @@ A test fails if:
 
 ---
 
-## SR.INL.02 — Inline Reference for Multiple Sections
+## 7.7 SR.INL.02 — Inline Reference for Multiple Sections
 
 | Field            | Description |
 |------------------|-------------|
@@ -327,7 +327,7 @@ A test fails if:
 
 ---
 
-## SCM.FUP.01 — Handle Follow-Up Prompt
+## 7.8 SCM.FUP.01 — Handle Follow-Up Prompt
 
 | Field            | Description |
 |------------------|-------------|
@@ -344,7 +344,7 @@ A test fails if:
 
 ---
 
-## SCM.MUL.01 — Multi-Turn Conversation with Context
+## 7.9 SCM.MUL.01 — Multi-Turn Conversation with Context
 
 | Field            | Description |
 |------------------|-------------|
