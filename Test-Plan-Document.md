@@ -174,6 +174,7 @@ A test fails if:
 ---
 
 # 7. Detailed Test Cases
+
 ## PU.INT.01 — Understand Direct Prompt with Clear Intent
 
 | Field            | Description |
@@ -188,6 +189,8 @@ A test fails if:
 |                  | [V02] Chatbot responds with accurate login steps |
 | **Cleanup**       | None |
 
+---
+
 ## PU.INT.02 — Handle Vague or Abstract Prompt
 
 | Field            | Description |
@@ -201,6 +204,155 @@ A test fails if:
 |                  | [V01] Chatbot infers the user is referring to report generation |
 |                  | [V02] Chatbot provides appropriate guidance from knowledge base |
 | **Cleanup**       | None |
+
+---
+
+## PU.ENT.01 — Entity Recognition with Multiple Concepts
+
+| Field            | Description |
+|------------------|-------------|
+| **Purpose**       | Test whether the chatbot can resolve multiple entities |
+| **Requirements**  | 3.1.4.3 |
+| **Priority**      | Medium |
+| **Estimated Time**| 5 Minutes |
+| **Setup**         | Load HTML doc with sections on "Password Reset" and "Support" |
+| **Procedure**     | [A01] User enters: "Can I reset my password and contact support?" |
+|                  | [V01] Chatbot extracts both entities |
+|                  | [V02] Chatbot provides responses for both topics |
+| **Cleanup**       | None |
+
+---
+
+## KR.HDR.01 — Match Prompt to HTML Heading
+
+| Field            | Description |
+|------------------|-------------|
+| **Purpose**       | Test heading-based retrieval |
+| **Requirements**  | 3.1.4.5 |
+| **Priority**      | High |
+| **Estimated Time**| 3 Minutes |
+| **Setup**         | HTML contains `<h2>How to upload a document</h2>` |
+| **Procedure**     | [A01] User enters: "How can I upload documents?" |
+|                  | [V01] Chatbot locates heading in KB |
+|                  | [V02] Chatbot summarizes and responds based on that section |
+| **Cleanup**       | None |
+
+---
+
+## KR.SEQ.01 — Sequential Scanning Retrieval
+
+| Field            | Description |
+|------------------|-------------|
+| **Purpose**       | Test retrieval from paragraph-level, not heading-based |
+| **Requirements**  | 3.1.4.5 |
+| **Priority**      | Medium |
+| **Estimated Time**| 3 Minutes |
+| **Setup**         | HTML document contains embedded paragraph on export limits |
+| **Procedure**     | [A01] User asks: "Is there a size limit when exporting files?" |
+|                  | [V01] Chatbot searches non-header content |
+|                  | [V02] Responds with info found in paragraph text |
+| **Cleanup**       | None |
+
+---
+
+## RG.COH.01 — Generate Coherent Response
+
+| Field            | Description |
+|------------------|-------------|
+| **Purpose**       | Ensure chatbot’s reply is grammatically correct and readable |
+| **Requirements**  | 3.1.4.3 |
+| **Priority**      | High |
+| **Estimated Time**| 2 Minutes |
+| **Setup**         | Knowledge base loaded |
+| **Procedure**     | [A01] User enters: "What does the red button do?" |
+|                  | [V01] Chatbot analyzes intent and locates related info |
+|                  | [V02] Chatbot responds in full, coherent sentences |
+| **Cleanup**       | None |
+
+---
+
+## RG.COMP.01 — Multi-Part Answer Completion
+
+| Field            | Description |
+|------------------|-------------|
+| **Purpose**       | Ensure chatbot handles multi-part queries completely |
+| **Requirements**  | 3.1.4.3 |
+| **Priority**      | Medium |
+| **Estimated Time**| 3 Minutes |
+| **Setup**         | HTML has info on password reset and email change |
+| **Procedure**     | [A01] User asks: "How do I reset my password and change my email?" |
+|                  | [V01] Chatbot parses both tasks |
+|                  | [V02] Provides responses to both in one message |
+| **Cleanup**       | None |
+
+---
+
+## SR.INL.01 — Inline Reference in Response
+
+| Field            | Description |
+|------------------|-------------|
+| **Purpose**       | Validate inline reference to a section |
+| **Requirements**  | 3.1.4.5 |
+| **Priority**      | High |
+| **Estimated Time**| 3 Minutes |
+| **Setup**         | HTML contains section "Exporting Reports" |
+| **Procedure**     | [A01] User enters: "How can I export reports?" |
+|                  | [V01] Chatbot finds relevant section |
+|                  | [V02] Chatbot includes phrase like "As described in the 'Exporting Reports' section…" |
+| **Cleanup**       | None |
+
+---
+
+## SR.INL.02 — Inline Reference for Multiple Sections
+
+| Field            | Description |
+|------------------|-------------|
+| **Purpose**       | Reference two HTML sections in one response |
+| **Requirements**  | 3.1.4.5 |
+| **Priority**      | Medium |
+| **Estimated Time**| 3 Minutes |
+| **Setup**         | HTML contains "Data Export" and "Email Reports" sections |
+| **Procedure**     | [A01] User enters: "How can I export reports?" |
+|                  | [V01] Chatbot finds both relevant sections |
+|                  | [V02] Chatbot includes references to both in the reply |
+| **Cleanup**       | None |
+
+---
+
+## SCM.FUP.01 — Handle Follow-Up Prompt
+
+| Field            | Description |
+|------------------|-------------|
+| **Purpose**       | Test context management with follow-up prompts |
+| **Requirements**  | 3.1.4.5 |
+| **Priority**      | High |
+| **Estimated Time**| 4 Minutes |
+| **Setup**         | HTML includes user profile and password management |
+| **Procedure**     | [A01] User enters: "How do I change my email?" |
+|                  | [V01] Chatbot responds with correct steps |
+|                  | [A02] User follows with: "What if I forgot my password?" |
+|                  | [V02] Chatbot continues context and provides reset instructions |
+| **Cleanup**       | None |
+
+---
+
+## SCM.MUL.01 — Multi-Turn Conversation with Context
+
+| Field            | Description |
+|------------------|-------------|
+| **Purpose**       | Verify chatbot retains context for multiple exchanges |
+| **Requirements**  | 3.1.4.5 |
+| **Priority**      | Medium |
+| **Estimated Time**| 4 Minutes |
+| **Setup**         | Simulate 3-question user session |
+| **Procedure**     | [A01] User: "How do I create a report?" |
+|                  | [V01] Chatbot replies |
+|                  | [A02] User: "How can I export it?" |
+|                  | [V02] Chatbot continues from same context |
+|                  | [A03] User: "Can I email it too?" |
+|                  | [V03] Chatbot provides final cohesive answer |
+| **Cleanup**       | None |
+
 
 
 
