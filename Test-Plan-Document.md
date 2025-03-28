@@ -134,11 +134,11 @@ A test fails if:
 ## 6.2 Knowledge Retrieval (KR)
 
 ### 6.2.1 Subfeatures to be tested
-- KR.HDR – Heading-Based Retrieval: Retrieve based on HTML headings.  
-- KR.SEQ – Sequential Scanning: Scan full document for matching content beyond headers. 
+- **KR.HDR** – Heading-Based Retrieval: Retrieve based on HTML headings.  
+- **KR.SEQ** – Sequential Scanning: Scan full document for matching content beyond headers. 
 
 ### 6.2.2 Test Cases
-| TC ID     | Requirements          | Priority | Scenario Description                                    |
+| **TC ID**     | **Requirements**          | **Priority** | **Scenario Description**                                    |
 |----------|-----------------------|----------|---------------------------------------------------------|
 | KR.HDR.01 | 3.1.4.5 – Step-by-Step Guidance [1]   | H        | Ask a question that maps to an HTML heading             |
 | KR.SEQ.01 | 3.1.4.5 – Step-by-Step Guidance [1]   | M        | Ask a question that requires scanning paragraph text     |
@@ -146,11 +146,11 @@ A test fails if:
 ## 6.3 Response Generation (RG)
 
 ### 6.3.1 Subfeatures to be tested
-- RG.COH – Coherent Response: Response must be grammatically correct and readable.  
-- RG.COMP – Complete Answer: Covers all parts of a multi-part question.  
+- **RG.COH** – Coherent Response: Response must be grammatically correct and readable.  
+- **RG.COMP** – Complete Answer: Covers all parts of a multi-part question.  
 
 ### 6.3.2 Test Cases
-| TC ID      | Requirements          | Priority | Scenario Description                                |
+| **TC ID**      | **Requirements**          | **Priority** | **Scenario Description**                                |
 |-----------|-----------------------|----------|-----------------------------------------------------|
 | RG.COH.01 | 3.1.4.3 – AI-Based Text Response [1]  | H        | Provide a prompt and evaluate the linguistic quality of the output        |
 | RG.COMP.01| 3.1.4.3 – AI-Based Text Response [1] | M        | Ask a two-part question; chatbot should answer both parts clearly  |
@@ -158,10 +158,10 @@ A test fails if:
 ## 6.4 Source Reference Inclusion (SR)
 
 ### 6.4.1 Subfeatures to be tested
-- SR.INL – Inline References: Include direct reference (e.g., “As described under section 4.1”).  
+- **SR.INL** – Inline References: Include direct reference (e.g., “As described under section 4.1”).  
 
 ### 6.4.2 Test Cases
-| TC ID      | Requirements          | Priority | Scenario Description                                            |
+| **TC ID**      | **Requirements**          | **Priority** | **Scenario Description**                                            |
 |-----------|-----------------------|----------|-----------------------------------------------------------------|
 | SR.INL.01 | 3.1.4.5 – [1]    | H        | Answer includes inline mention of section or heading                      |
 | SR.INL.02 | 3.1.4.5 – [1]    | M        | Chatbot references two or more relevant HTML sections in a single response                    |
@@ -169,11 +169,11 @@ A test fails if:
 ## 6.5 Session Context Management (SCM)
 
 ### 6.5.1 Subfeatures to be tested
-- SCM.FUP – Follow-Up Prompt Resolution: Chatbot retains context of previous message.  
-- SCM.MUL – Multi-turn Sessions: Handles 3+ interactions with consistent context.  
+- **SCM.FUP** – Follow-Up Prompt Resolution: Chatbot retains context of previous message.  
+- **SCM.MUL** – Multi-turn Sessions: Handles 3+ interactions with consistent context.  
 
 ### 6.5.2 Test Cases
-| TC ID       | Requirements          | Priority | Scenario Description                                      |
+| **TC ID**       | **Requirements**          | **Priority** | **Scenario Description**                                      |
 |-------------|-----------------------|----------|-----------------------------------------------------------|
 | SCM.FUP.01  | 3.1.4.5 – -Step-by-Step Guidance [1]   | H        | Ask follow-up question using pronouns or ellipsis                         |
 | SCM.MUL.01  | 3.1.4.5 – Step-by-Step Guidance [1]    | M        | Conduct a 3-turn conversation and check for context retention              |
