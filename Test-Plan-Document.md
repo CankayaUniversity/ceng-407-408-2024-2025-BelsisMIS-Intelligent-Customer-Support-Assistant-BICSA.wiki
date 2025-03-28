@@ -20,13 +20,57 @@
 ---
 
 # Table of Contents
-1. [Introduction](#1-introduction)  
-2. [Features to be Tested](#2-features-to-be-tested)  
-3. [Features Not to Be Tested](#3-features-not-to-be-tested)  
-4. [Item Pass/Fail Criteria](#4-item-passfail-criteria)  
-5. [References](#5-references)  
-6. [Test Design Specifications](#6-test-design-specifications)  
-7. [Detailed Test Cases](#7-detailed-test-cases)  
+
+## 1. Introduction
+- 1.1 Version Control
+- 1.2 Overview
+- 1.3 Scope
+- 1.4 Terminology
+
+## 2. Features to be Tested
+- 2.1 Prompt Understanding (PU)
+- 2.2 Knowledge Retrieval (KR)
+- 2.3 Response Generation (RG)
+- 2.4 Source Reference Inclusion (SR)
+- 2.5 Session Context Management (SCM)
+
+## 3. Features Not to Be Tested
+
+## 4. Item Pass/Fail Criteria
+- 4.1 Exit Criteria
+
+## 5. References
+
+## 6. Test Design Specifications
+- 6.1 Prompt Understanding (PU)
+  - 6.1.1 Subfeatures to be tested
+  - 6.1.2 Test Cases
+- 6.2 Knowledge Retrieval (KR)
+  - 6.2.1 Subfeatures to be tested
+  - 6.2.2 Test Cases
+- 6.3 Response Generation (RG)
+  - 6.3.1 Subfeatures to be tested
+  - 6.3.2 Test Cases
+- 6.4 Source Reference Inclusion (SR)
+  - 6.4.1 Subfeatures to be tested
+  - 6.4.2 Test Cases
+- 6.5 Session Context Management (SCM)
+  - 6.5.1 Subfeatures to be tested
+  - 6.5.2 Test Cases
+
+## 7. Detailed Test Cases
+- 7.1 PU.INT.01 — Understand Direct Prompt with Clear Intent  
+- 7.1 PU.INT.02 — Handle Vague or Abstract Prompt  
+- 7.2 PU.ENT.01 — Entity Recognition with Multiple Concepts  
+- 7.3 KR.HDR.01 — Match Prompt to HTML Heading  
+- 7.4 KR.SEQ.01 — Sequential Scanning Retrieval  
+- 7.5 RG.COH.01 — Generate Coherent Response  
+- 7.6 RG.COMP.01 — Multi-Part Answer Completion  
+- 7.7 SR.INL.01 — Inline Reference in Response  
+- 7.7 SR.INL.02 — Inline Reference for Multiple Sections  
+- 7.8 SCM.FUP.01 — Handle Follow-Up Prompt  
+- 7.9 SCM.MUL.01 — Multi-Turn Conversation with Context  
+
 
 ---
 
