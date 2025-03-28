@@ -38,7 +38,11 @@
 | 1.0        | Initial version of the test plan | March 24, 2025  |
 
 ## 1.2 Overview  
-This document outlines the testing strategy for the AI-powered chatbot developed using the OpenAI Assistant model. The chatbot responds to user prompts by referencing a set of HTML-based end-user documents, which serve as its primary knowledge base.
+This document outlines the testing strategy for the AI-powered chatbot developed using the OpenAI
+Assistant model. The chatbot is designed to respond to user prompts by referencing a set of HTML-based
+end-user documents, which serve as its primary knowledge base. The test plan aims to ensure that the
+chatbot accurately retrieves and presents information from this knowledge base in a coherent and
+contextually appropriate manner.
 
 ## 1.3 Scope  
 This test plan applies to all chatbot components interacting with the knowledge base, including:  
@@ -47,6 +51,9 @@ This test plan applies to all chatbot components interacting with the knowledge 
 - Response generation  
 - Context retention within a session  
 - Response traceability to HTML content  
+
+It includes both manual and automated test cases, test design specifications, and validation strategies to
+ensure the chatbot performs correctly under various scenarios.
 
 ## 1.4 Terminology  
 | Acronym | Definition                          |
