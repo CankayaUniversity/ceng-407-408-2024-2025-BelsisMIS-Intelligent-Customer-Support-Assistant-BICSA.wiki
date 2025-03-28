@@ -125,7 +125,7 @@ A test fails if:
 - **PU.ENT** – Entity Recognition: The chatbot detects and isolates important entities within the input prompt.
 
 ### 6.1.2 Test Cases
-| TC ID     | Requirements          | Priority | Scenario Description                                    |
+| **TC ID**     | **Requirements**          | **Priority** | **Scenario Description**                                    |
 |----------|-----------------------|----------|---------------------------------------------------------|
 | PU.INT.01 | 3.1.4.1 – User Inquiry Resolution [1]    | H        | User asks a direct question based on a KB heading in the KB      |
 | PU.INT.02 | 3.1.4.1 – User Inquiry Resolution [1]     | H        | User asks an abstract/vague question to see if chatbot guesses intent                   |
