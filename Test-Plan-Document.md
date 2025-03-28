@@ -184,9 +184,10 @@ A test fails if:
 | **Estimated Time**| 3 Minutes |
 | **Setup**         | HTML includes section: *"How to log in to the system"* |
 | **Procedure**     | [A01] User enters the prompt: "How do I log in to the system?"  
-                    [V01] Chatbot matches prompt to relevant HTML section  
-                    [V02] Chatbot responds with accurate login steps |
+&nbsp;                   [V01] Chatbot matches prompt to relevant HTML section  
+&nbsp;                   [V02] Chatbot responds with accurate login steps |
 | **Cleanup**       | None |
+
 
 
 
