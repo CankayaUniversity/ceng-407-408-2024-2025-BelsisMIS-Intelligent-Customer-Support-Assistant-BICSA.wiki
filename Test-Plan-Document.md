@@ -127,9 +127,9 @@ A test fails if:
 ### 6.1.2 Test Cases
 | TC ID     | Requirements          | Priority | Scenario Description                                    |
 |----------|-----------------------|----------|---------------------------------------------------------|
-| PU.INT.01 | 3.1.4.1 – Inquiry Resolution [1]    | H        | User asks a direct question based on a KB heading       |
-| PU.INT.02 | 3.1.4.1 – Inquiry     | H        | User asks an abstract/vague question                    |
-| PU.ENT.01 | 3.1.4.3 – AI Response | M        | User includes multiple entities, chatbot resolves both  |
+| PU.INT.01 | 3.1.4.1 – User Inquiry Resolution [1]    | H        | User asks a direct question based on a KB heading       |
+| PU.INT.02 | 3.1.4.1 – User Inquiry Resolution [1]     | H        | User asks an abstract/vague question                    |
+| PU.ENT.01 | 3.1.4.3 – AI-Based Text Response [1] | M        | User includes multiple entities, chatbot resolves both  |
 
 ## 6.2 Knowledge Retrieval (KR)
 
