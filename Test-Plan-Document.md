@@ -416,7 +416,21 @@ A test fails if:
 | **Cleanup**       | None |
 
 
+## 8. Test Results
 
+| **TC_ID** | **Priority** | **Result** | **Explanation** |
+|-----------|--------------|------------|-----------------|
+| PU.INT.01 | High | Pass | The chatbot correctly identifies the user's goal or information need. |
+| PU.INT.02 | High | Pass | The chatbot correctly identifies the user's goal or information need. |
+| PU.ENT.01 | Medium | Pass | The chatbot detects and isolates important entities within the input prompt. |
+| KR.HDR.01 | High | Pass | Retrieve based on HTML headings |
+| KR.SEQ.01 | Medium | Pass | Scan full document for matching content beyond headers. |
+| RG.COH.01 | High | Pass | Response must be grammatically correct and readable. |
+| RG.COMP.01 | Medium | Pass | Covers all parts of a multi-part question. |
+| SR.INL.01 | High | Pass | Include direct reference (e.g., "As described under section 4.1"). |
+| SR.INL.02 | Medium | Pass | Include direct reference (e.g., "As described under section 4.1"). |
+| SCM.FUP.01 | High | Fail | Chatbot retains context of previous message. |
+| SCM.MUL.01 | Medium | Pass | Handles 3+ interactions with consistent context. |
 
 
 
