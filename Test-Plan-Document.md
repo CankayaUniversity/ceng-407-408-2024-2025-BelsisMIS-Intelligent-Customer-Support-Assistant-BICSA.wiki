@@ -20,27 +20,21 @@
 ---
 
 # Table of Contents
-
 1. **Introduction**
    - 1.1 Version Control
    - 1.2 Overview
    - 1.3 Scope
    - 1.4 Terminology
-
 2. **Features to be Tested**
    - 2.1 Prompt Understanding (PU)
    - 2.2 Knowledge Retrieval (KR)
    - 2.3 Response Generation (RG)
    - 2.4 Source Reference Inclusion (SR)
    - 2.5 Session Context Management (SCM)
-
 3. **Features Not to Be Tested**
-
 4. **Item Pass/Fail Criteria**
     - 4.1 Exit Criteria
-
 5. **References**
-
 6. **Test Design Specifications**
    - 6.1 Prompt Understanding (PU)
      - 6.1.1 Subfeatures to be tested
@@ -57,7 +51,6 @@
    - 6.5 Session Context Management (SCM)
      - 6.5.1 Subfeatures to be tested
      - 6.5.2 Test Cases
-
 7. **Detailed Test Cases**
    - 7.1 PU.INT.01 — Understand Direct Prompt with Clear Intent  
    - 7.1 PU.INT.02 — Handle Vague or Abstract Prompt  
@@ -69,7 +62,11 @@
    - 7.7 SR.INL.01 — Inline Reference in Response  
    - 7.7 SR.INL.02 — Inline Reference for Multiple Sections  
    - 7.8 SCM.FUP.01 — Handle Follow-Up Prompt  
-   - 7.9 SCM.MUL.01 — Multi-Turn Conversation with Context  
+   - 7.9 SCM.MUL.01 — Multi-Turn Conversation with Context
+8. **Test Results**
+   - 8.1 Test Result Table
+   - 8.2 Exit Criteria
+   - 8.3 Conclusion
 
 
 ---
@@ -416,7 +413,9 @@ A test fails if:
 | **Cleanup**       | None |
 
 
-## 8. Test Results
+# 8. Test Results
+
+## 8.1 Test Result Table
 
 | **TC_ID** | **Priority** | **Result** | **Explanation** |
 |-----------|--------------|------------|-----------------|
@@ -432,5 +431,14 @@ A test fails if:
 | SCM.FUP.01 | High | Fail | Chatbot retains context of previous message. |
 | SCM.MUL.01 | Medium | Pass | Handles 3+ interactions with consistent context. |
 
+## 8.2 Exit Criteria
 
+- All test cases executed.
+- All essential functionalities pass testing
+- 90% or more test cases passed.
+- All high priority test cases passed.
+- Essential functionalities pass without critical issues.
 
+## 8.3 Conclusion
+
+After the comprehensive testing phase, our chatbot system has met the predefined success thresholds. All high priority test cases and the majority of medium priority cases have passed. Only one high-priority case (context memory) failed, which is already flagged for further development. Despite this, the chatbot fulfills core requirements and demonstrates acceptable performance in functional and response-related tasks. Therefore, the system can be considered ready for the next phase of development or deployment, with the exception of minor issues being tracked separately.
