@@ -612,18 +612,12 @@ user base, even under heavy workload conditions.
 
 # 4. Technical Details
 
-The backend system shall incorporate a modular architecture, allowing seamless updates and
-feature expansions. Additionally, the integration of advanced AI libraries, such as
-
-
-Google’s Gemini API will provide a robust framework for natural language understanding and contextual analysis, enabling efficient and scalable AI-driven interactions.
+The backend system shall incorporate a modular architecture, allowing seamless updates and feature expansions. Additionally, the integration of advanced AI libraries from OpenAI will provide a robust framework for natural language understanding and contextual analysis, enabling efficient and scalable AI-driven interactions.
 
 ## 4.1 Technology Stack
 
-- Frontend: React for web interfaces.
-- Backend: The chatbot system is planned to be developed using Python with FastAPI
-    for AI integration.
-- Database: PostgreSQL for data storage and management.
+- Frontend: ASP.NET Core (Razor Pages) for web interfaces.
+- Backend: The chatbot system is developed using Python with FastAPI for AI integration.
 - Hosting: Local deployment on dedicated servers with containerized deployment using
     Docker
 
@@ -635,11 +629,13 @@ Google’s Gemini API will provide a robust framework for natural language under
 
 ## 4.3 API’s
 
-During the integration phase of the Level 0 AI-powered user support chatbot, Google's Gemini API will be integrated to ensure seamless communication between the chatbot and the existing Belsis.NET system. The API implementation will be designed to meet the scalability and security requirements of the system, enabling the chatbot to retrieve and process relevant data in real-time using the RAG approach while maintaining strict compliance with data privacy regulations.
+During the integration phase of the Level 0 AI-powered user support chatbot, OpenAI’s API will be integrated to ensure seamless communication between the chatbot and the existing BELSİS.NET system. The API implementation will be designed to meet the scalability and security requirements of the system, enabling the chatbot to retrieve and process relevant data in real-time using the RAG approach while maintaining strict compliance with data privacy regulations.
 
 ## 4.4 AI Model
 
-For the development of the user support chatbot, the chosen AI model will leverage Natural Language Processing (NLP) capabilities to understand and respond to user queries effectively. Considering the project requirements, Google's Gemini AI has been chosen due to its advanced NLP capabilities, offering robust language understanding and seamless integration with the existing ASP-based Belsis.NET system. Gemini AI stands out with its multimodal capabilities, advanced contextual understanding, and efficient processing, making it well-suited for dynamic and interactive user support applications. The selected model will utilize Retrieval-Augmented Generation (RAG) with domain-specific data to ensure accurate and context-aware responses. This approach guarantees a scalable and efficient solution, capable of meeting the evolving needs of the municipality's digital infrastructure.
+For the development of the user support chatbot, the chosen AI model will leverage Natural Language Processing (NLP) capabilities provided by OpenAI to understand and respond to user queries effectively. Considering the project requirements, OpenAI's model has been selected due to its robust language understanding, ease of integration, and proven performance in enterprise applications.
+
+The selected model will utilize Retrieval-Augmented Generation (RAG) with domain-specific data to ensure accurate and context-aware responses. This approach guarantees a scalable and efficient solution, capable of meeting the evolving needs of the municipality's digital infrastructure.
 
 The chatbot will follow robust security protocols to protect data and ensure reliable
 operation:
