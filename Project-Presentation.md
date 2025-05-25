@@ -1,1 +1,1 @@
-[Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-BelsisMIS-Intelligent-Customer-Support-Assistant-BICSA/blob/main/documents/Project_Poster.pdf)
+[Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-BelsisMIS-Intelligent-Customer-Support-Assistant-BICSA/blob/main/documents/408_presentation.pdf)
