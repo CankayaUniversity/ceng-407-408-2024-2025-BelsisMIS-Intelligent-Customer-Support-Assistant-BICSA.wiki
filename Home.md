@@ -5,13 +5,7 @@ The chatbot acts as a bridge between municipal employees and the complex functio
 Integrated across key BELSİS.NET modules, it ensures 24/7 availability via web platforms, empowering users to resolve their queries independently.
 The chatbot prioritizes usability, security, and flexibility. This initiative not only streamlines support operations but also aligns with the evolving needs of municipal services, delivering an efficient, user-friendly, and future-proof solution.
 
-## Documents
 
-- [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-BelsisMIS-Intelligent-Customer-Support-Assistant-BICSA/wiki/Project-Work-Plan)
-- [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-BelsisMIS-Intelligent-Customer-Support-Assistant-BICSA/wiki/Literature-Review)
-- [Software Requirements Specifications (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-BelsisMIS-Intelligent-Customer-Support-Assistant-BICSA/wiki/Software-Requirements-Specifications-(SRS))
-- [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-BelsisMIS-Intelligent-Customer-Support-Assistant-BICSA/wiki/Software-Desing-Document-(SDD))
-- [Project Web Page](https://emrecanselvili.wixsite.com/bicsa1)
 
 ## Team Members
 | Name                   | Student Number |
