@@ -1,0 +1,1 @@
+[Work Plan - 408](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-BelsisMIS-Intelligent-Customer-Support-Assistant-BICSA/blob/main/documents/Work_Plan_408.pdf)
